@@ -1,4 +1,706 @@
-<section class="bg-sec" id="media">
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Refleksi | PQI6004 — Muhammad Hafiz Esqandar</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+    :root {
+      --bg: #090c0c;
+      --surface: #101515;
+      --card: rgba(16, 22, 22, 0.92);
+      --border: #253333;
+      /* Tukar kepada #d92626 untuk gaya merah poster */
+      --accent: #1d63dc;
+      --accent-glow: rgba(29, 99, 220, 0.35);
+      --silver: #e5e9ec;
+      --muted: #a6b2b6;
+      --white: #f8fafc;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--silver);
+      line-height: 1.78;
+      overflow-x: hidden;
+    }
+
+    /* READING PROGRESS */
+    .progress-wrap {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      z-index: 200;
+      background: rgba(255,255,255,0.06);
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #60a5fa);
+      transition: width 0.1s linear;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 12, 12, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Anton', Impact, sans-serif;
+      color: var(--white);
+      font-size: 21px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--white); }
+
+    /* SECTIONS & BACKGROUNDS */
+    .bg-sec {
+      position: relative;
+      background-color: var(--surface);
+      background-size: cover;
+      background-position: center;
+      background-attachment: scroll;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section, header.hero {
+      padding: 82px 8%;
+      scroll-margin-top: 62px;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      color: var(--accent);
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-family: 'Anton', Impact, sans-serif;
+      font-size: clamp(32px, 4.8vw, 48px);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 14px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      max-width: 780px;
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    #home {
+      min-height: 550px;
+      display: flex;
+      align-items: center;
+      background-image:
+        radial-gradient(circle at 68% 20%, rgba(255,255,255,0.11) 0%, rgba(9,12,12,0.84) 50%, #090c0c 96%),
+        url('Code_Generated_Image.jpeg');
+    }
+    #about {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.85) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80');
+    }
+    #reflection {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.84) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=80');
+    }
+    #ubd {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.85) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=80');
+    }
+    #growth {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.85) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80');
+    }
+    #application {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.84) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80');
+    }
+    #resume {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.86) 55%, rgba(9,12,12,0.96)),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80');
+    }
+    #game-zone {
+      background-image:
+        radial-gradient(circle at 50% 20%, rgba(255,255,255,0.06) 0%, rgba(9,12,12,0.84) 55%, #090c0c 98%),
+        linear-gradient(180deg, rgba(9,12,12,0.60) 0%, rgba(9,12,12,0.90) 100%),
+        url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80');
+    }
+    #media {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.86) 55%, rgba(9,12,12,0.95)),
+        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+    }
+    #conclusion {
+      text-align: center;
+      background-image:
+        radial-gradient(circle at center, rgba(29,99,220,0.20) 0%, rgba(9,12,12,0.95) 78%),
+        url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    /* HERO */
+    .hero-tag {
+      color: var(--silver);
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .hero h1 {
+      font-family: 'Anton', Impact, sans-serif;
+      font-size: clamp(44px, 7.5vw, 80px);
+      line-height: 0.96;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-shadow: 0 10px 30px rgba(0,0,0,0.9);
+      margin: 10px 0 20px;
+    }
+    .hero p {
+      max-width: 680px;
+      color: var(--silver);
+      font-size: 15.2px;
+      margin-bottom: 24px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      max-width: 780px;
+      margin-bottom: 26px;
+    }
+    .kpi {
+      background: rgba(12, 16, 16, 0.86);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 3px;
+    }
+    .kpi strong {
+      display: block;
+      font-family: 'Anton', Impact, sans-serif;
+      font-size: 20px;
+      color: var(--white);
+      letter-spacing: 0.6px;
+    }
+    .kpi span { font-size: 12px; color: var(--muted); }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 6px 20px var(--accent-glow);
+      transition: transform 0.2s, background 0.2s, color 0.2s;
+    }
+    .btn:hover { background: var(--white); color: #090c0c; transform: translateY(-2px); }
+
+    /* FILTER PILLS */
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+    .chip {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .chip.active, .chip:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    /* ABOUT */
+    .about-grid { display: grid; grid-template-columns: 1fr 1.45fr; gap: 36px; align-items: start; }
+    .profile-box {
+      min-height: 310px;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      background: radial-gradient(circle at top, #1b2424, #0c1010);
+      border-radius: 4px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0;
+      overflow: hidden;
+    }
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      min-height: 310px;
+      object-fit: cover;
+      object-position: center top;
+      filter: contrast(1.08) brightness(0.94);
+      display: block;
+    }
+    .info-box {
+      margin-top: 18px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 18px;
+      font-size: 13.8px;
+    }
+
+    /* CARDS */
+    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--border);
+      border-radius: 4px;
+      padding: 26px;
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s ease, transform 0.45s ease, border-top-color 0.2s;
+    }
+    .card.visible { opacity: 1; transform: translateY(0); }
+    .card:hover { border-top-color: var(--accent); transform: translateY(-4px); }
+    .card.dimmed { opacity: 0.35; }
+    .card-num { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: 2px; display: block; margin-bottom: 8px; }
+    .card h3 { font-family: 'Anton', Impact, sans-serif; font-size: 21px; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+    .card-note { font-size: 12.8px; color: var(--silver); border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; }
+
+    /* UBD INTERACTIVE TABS */
+    .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn {
+      background: var(--card);
+      color: var(--silver);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 3px;
+      font-family: 'Anton', Impact, sans-serif;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .tab-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      padding: 26px;
+    }
+    .tab-panel h3 { font-family: 'Anton', Impact, sans-serif; font-size: 24px; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
+    .tab-panel p { color: var(--muted); font-size: 14.5px; margin-bottom: 10px; }
+    .tab-panel ul { margin-left: 18px; color: var(--silver); font-size: 14px; }
+    .tab-panel li { margin-bottom: 6px; }
+
+    /* GROWTH */
+    .growth-list { border-left: 2px solid var(--accent); padding-left: 28px; max-width: 840px; }
+    .growth-item { margin-bottom: 26px; }
+    .growth-item h3 { font-family: 'Anton', Impact, sans-serif; font-size: 21px; text-transform: uppercase; color: var(--white); margin-bottom: 6px; }
+    .growth-item p { color: var(--muted); font-size: 14.3px; }
+
+    /* QUOTE & RESUME */
+    .quote {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      padding: 26px;
+      margin-top: 28px;
+      color: var(--white);
+      font-family: 'Anton', Impact, sans-serif;
+      text-transform: uppercase;
+      font-size: clamp(18px, 2.6vw, 22px);
+    }
+    .resume-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .resume-box { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 4px; padding: 26px; }
+    .resume-box h3 { font-family: 'Anton', Impact, sans-serif; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; }
+    .resume-box p, .resume-box li { color: var(--muted); font-size: 14.2px; margin-bottom: 8px; list-style: none; }
+    .resume-box li::before { content: "▪ "; color: var(--accent); }
+
+    /* GAME ZONE */
+    .game-card {
+      background: rgba(12, 16, 16, 0.90);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 30px;
+      max-width: 780px;
+      backdrop-filter: blur(6px);
+    }
+    .quiz-meta { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 8px; }
+    .quiz-q { font-size: 18.5px; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+    .quiz-opts { display: grid; gap: 10px; }
+    .quiz-opt {
+      background: #141b1b;
+      color: var(--silver);
+      border: 1px solid var(--border);
+      padding: 13px 16px;
+      border-radius: 4px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .quiz-opt:hover { border-color: var(--accent); background: #1a2424; }
+    .quiz-opt.correct { background: rgba(22, 163, 74, 0.25); border-color: #22c55e; color: #fff; }
+    .quiz-opt.wrong { background: rgba(220, 38, 38, 0.25); border-color: #ef4444; color: #fff; }
+    .quiz-fb { margin-top: 14px; font-size: 14px; color: var(--silver); }
+
+    /* MEDIA */
+    .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .media-card { background: var(--card); border: 1px dashed var(--accent); border-radius: 4px; padding: 26px; text-align: center; }
+    .media-card h3 { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
+    .media-card p { font-size: 13.8px; color: var(--muted); }
+
+    #conclusion p { max-width: 740px; margin: 0 auto 18px; color: var(--muted); font-size: 14.8px; }
+    footer { text-align: center; padding: 26px 6%; background: #060808; color: var(--muted); font-size: 11.5px; letter-spacing: 1.2px; text-transform: uppercase; }
+    footer span { color: var(--accent); }
+
+    @media (max-width: 780px) {
+      section, header.hero { padding: 62px 6%; }
+      .about-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+  <nav>
+    <div class="logo">PORTFOLIO<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Utama</a></li>
+      <li><a href="#about">Profil</a></li>
+      <li><a href="#reflection">Refleksi</a></li>
+      <li><a href="#ubd">UbD</a></li>
+      <li><a href="#growth">Evolusi</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#game-zone">Game</a></li>
+      <li><a href="#media">Media</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero bg-sec" id="home">
+    <div class="container">
+      <div class="hero-tag">Diploma Pascasiswazah Pendidikan • Universiti Malaya</div>
+      <h1>PERJALANAN SAYA<br>MENJADI PENDIDIK</h1>
+      <p>
+        Portfolio refleksi digital oleh <strong>Muhammad Hafiz Esqandar bin Asmadi</strong> bagi kursus
+        <strong>PQI6004</strong> (Tugasan 1 — 20% wajaran). Dokumen ini menghubungkan pengalaman sebenar
+        dalam bidang keselamatan siber dan sokongan operasi IT dengan perancangan pengajaran berstruktur
+        berasaskan <em>Understanding by Design (UbD)</em>, integrasi teknologi pendidikan, serta pembelajaran
+        kontekstual dan komuniti.
+      </p>
+      <div class="kpi-strip">
+        <div class="kpi"><strong>3 TERAS</strong><span>UbD, Teknologi &amp; Komuniti</span></div>
+        <div class="kpi"><strong>3 PERINGKAT</strong><span>Backward Design Lengkap</span></div>
+        <div class="kpi"><strong>4 SOALAN</strong><span>Kuiz Diagnostik Interaktif</span></div>
+      </div>
+      <a href="#reflection" class="btn">TEROKA REFLEKSI →</a>
+    </div>
+  </header>
+
+  <section class="bg-sec" id="about">
+    <div class="container">
+      <span class="section-label">01 — Pengenalan Diri</span>
+      <div class="about-grid">
+        <div class="profile-box">
+          <img
+            src="Code_Generated_Image.jpeg"
+            alt="Gambar profil Muhammad Hafiz Esqandar bin Asmadi"
+            class="profile-img"
+          />
+        </div>
+        <div>
+          <h2 class="section-title">SALAM PERKENALAN.</h2>
+          <p style="color:var(--muted);margin-bottom:14px;">
+            Selamat datang ke portfolio refleksi saya. Sebagai pelatih di bawah program Diploma Pascasiswazah
+            Pendidikan (DPP) Universiti Malaya, saya melihat transisi daripada dunia teknikal (IT &amp; Cyber Security)
+            ke bilik darjah bukan sebagai perubahan arah secara mendadak, sebaliknya satu peluasan tanggungjawab:
+            memecahkan sistem yang kompleks kepada langkah yang difahami manusia.
+          </p>
+          <p style="color:var(--muted);">
+            Dalam konteks pendidikan abad ke-21, pelajar tidak sekadar memerlukan akses kepada maklumat, tetapi
+            kerangka untuk menapis, menguji, dan mengaplikasikan idea. Portfolio ini disusun untuk menunjukkan
+            bagaimana disiplin analitik, empati, dan refleksi berterusan membentuk identiti saya sebagai pendidik.
+          </p>
+          <div class="info-box">
+            <p><b>Nama:</b> Muhammad Hafiz Esqandar bin Asmadi</p>
+            <p><b>Program:</b> DPP, Universiti Malaya</p>
+            <p><b>Ijazah:</b> B.IT (Hons) Cyber Security, UPTM</p>
+            <p><b>Kursus:</b> PQI6004 (Assignment 1)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="reflection">
+    <div class="container">
+      <span class="section-label">02 — Refleksi Pembelajaran</span>
+      <h2 class="section-title">TIGA KONSEP UTAMA</h2>
+      <p class="section-sub">
+        Klik penapis di bawah untuk menyorot fokus tertentu. Setiap konsep dinilai bukan sekadar dari sudut teori,
+        tetapi kesannya terhadap keputusan reka bentuk pengajaran dan penglibatan pelajar.
+      </p>
+      <div class="filters">
+        <button class="chip active" data-filter="all">Semua</button>
+        <button class="chip" data-filter="ubd">UbD</button>
+        <button class="chip" data-filter="tech">Teknologi</button>
+        <button class="chip" data-filter="community">Komuniti</button>
+      </div>
+      <div class="cards-3">
+        <div class="card" data-topic="ubd">
+          <span class="card-num">REFLEKSI 01</span>
+          <h3>Understanding by Design</h3>
+          <p>
+            Pendekatan <em>backward design</em> memaksa saya berhenti daripada tabiat "mula dengan aktiviti"
+            dan menyoal terlebih dahulu: apakah kefahaman kekal yang masih relevan bertahun-tahun selepas kelas tamat?
+          </p>
+          <p>
+            Apabila bukti pentaksiran dirangka lebih awal, setiap tugasan mempunyai fungsi yang jelas—bukan sekadar
+            mengisi masa atau mengejar kuantiti slaid.
+          </p>
+          <div class="card-note">Implication: Rubrik &amp; soalan pencetus dikunci sebelum memilih alat.</div>
+        </div>
+        <div class="card" data-topic="tech">
+          <span class="card-num">REFLEKSI 02</span>
+          <h3>Integrasi Teknologi</h3>
+          <p>
+            Pengalaman dengan platform seperti Educaplay dan GeoGebra menunjukkan bahawa nilai pedagogi bergantung
+            pada ketepatan penjajaran, bukan kerumitan antara muka. Alat yang terlalu berat boleh menambah beban
+            kognitif dan mengaburkan konsep utama.
+          </p>
+          <p>
+            Teknologi paling berjaya apabila ia memberi maklum balas segera, memvisualisasikan perubahan, dan
+            membenarkan pelajar bereksperimen dengan selamat.
+          </p>
+          <div class="card-note">Implication: Utamakan arahan ringkas &amp; semakan kefahaman formatif.</div>
+        </div>
+        <div class="card" data-topic="community">
+          <span class="card-num">REFLEKSI 03</span>
+          <h3>Konteks &amp; Komuniti</h3>
+          <p>
+            Kerja berpasukan dan keterlibatan komuniti mendedahkan jurang antara andaian perancang dengan realiti
+            peserta. Perbezaan latar belakang, akses peranti, dan bahasa menuntut fleksibiliti yang tinggi.
+          </p>
+          <p>
+            Refleksi jujur selepas setiap sesi membantu saya menyesuaikan tempo, memperjelas contoh tempatan,
+            dan membina ruang belajar yang lebih inklusif.
+          </p>
+          <div class="card-note">Implication: Kaitkan masalah tugasan dengan situasi sebenar komuniti.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="ubd">
+    <div class="container">
+      <span class="section-label">03 — Kerangka Interaktif</span>
+      <h2 class="section-title">BACKWARD DESIGN (UBD)</h2>
+      <p class="section-sub">
+        Pilih peringkat di bawah untuk melihat peranan setiap fasa dalam merancang unit pembelajaran yang koheren.
+      </p>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="stage1">Stage 1: Desired Results</button>
+        <button class="tab-btn" data-tab="stage2">Stage 2: Evidence</button>
+        <button class="tab-btn" data-tab="stage3">Stage 3: Learning Plan</button>
+      </div>
+      <div class="tab-panel" id="tabPanel">
+        <h3>Stage 1 — Desired Results</h3>
+        <p>
+          Menetapkan kefahaman mendalam (<em>enduring understandings</em>), soalan pencetus (<em>essential questions</em>),
+          dan sasaran kompetensi yang mesti dibawa keluar oleh pelajar.
+        </p>
+        <ul>
+          <li>Fokus kepada prinsip yang boleh dipindahkan ke konteks baharu.</li>
+          <li>Mengelakkan senarai fakta terpisah yang cepat dilupakan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="growth">
+    <div class="container">
+      <span class="section-label">04 — Perkembangan Diri</span>
+      <h2 class="section-title">EVOLUSI PERJALANAN SAYA</h2>
+      <p class="section-sub">
+        Perkembangan sepanjang PQI6004 diukur melalui perubahan cara saya berfikir, menyusun bahan, dan berinteraksi.
+      </p>
+      <div class="growth-list">
+        <div class="growth-item">
+          <h3>Pengetahuan</h3>
+          <p>
+            Daripada melihat pengajaran sebagai penyampaian topik mengikut bab, saya kini memahami hubungan
+            struktural antara hasil pembelajaran, pentaksiran autentik, dan pengalaman belajar di bawah UbD.
+          </p>
+        </div>
+        <div class="growth-item">
+          <h3>Kemahiran</h3>
+          <p>
+            Keupayaan menterjemah idea teknikal kepada dokumentasi visual, struktur modul, serta penyelarasan sesi
+            yang lebih kemas—termasuk mengimbangi estetika reka bentuk dengan kebolehbacaan akademik.
+          </p>
+        </div>
+        <div class="growth-item">
+          <h3>Keyakinan Diri</h3>
+          <p>
+            Lebih bersedia menerima kritikan membina, merombak perancangan apabila maklum balas menunjukkan
+            kekeliruan pelajar, dan mengekalkan ketenangan ketika mengurus dinamika kumpulan.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="application">
+    <div class="container">
+      <span class="section-label">05 — Aplikasi Pembelajaran</span>
+      <h2 class="section-title">ILMU UNTUK MASA HADAPAN</h2>
+      <p class="section-sub">
+        Bagaimana prinsip kursus ini akan diterjemahkan ke dalam amalan bilik darjah, latihan, dan pembangunan pelajar.
+      </p>
+      <div class="cards-3">
+        <div class="card">
+          <span class="card-num">01</span>
+          <h3>Pengajaran</h3>
+          <p>
+            Menyediakan peta jajaran ringkas sebelum setiap unit: matlamat, bukti kefahaman, dan aktiviti.
+            Ini memudahkan semakan jurang apabila hasil pelajar tidak menepati jangkaan.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">02</span>
+          <h3>Teknologi Pendidikan</h3>
+          <p>
+            Menggabungkan simulasi ringkas, visualisasi berlabel, dan semakan formatif pendek (seperti exit ticket)
+            untuk mengesan miskonsepsi lebih awal sebelum pentaksiran akhir.
+          </p>
+        </div>
+        <div class="card">
+          <span class="card-num">03</span>
+          <h3>Pembangunan Pelajar</h3>
+          <p>
+            Merancang tugasan berasaskan senario yang menggalakkan justifikasi keputusan, etika digital, dan
+            refleksi kendiri agar pelajar bersedia menghadapi masalah tidak berstruktur.
+          </p>
+        </div>
+      </div>
+      <div class="quote">"Seorang pendidik bukan hanya mengajar untuk hari ini, tetapi membimbing generasi untuk masa hadapan."</div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="resume">
+    <div class="container">
+      <span class="section-label">06 — Profil Profesional</span>
+      <h2 class="section-title">RESUME RINGKAS</h2>
+      <p class="section-sub">
+        Ringkasan latar belakang akademik dan operasi yang menyokong pendekatan sistematik saya dalam pendidikan.
+      </p>
+      <div class="resume-grid">
+        <div class="resume-box">
+          <h3>Akademik</h3>
+          <p><strong>DPP</strong> — Universiti Malaya (Fokus pedagogi, reka bentuk kurikulum &amp; refleksi)</p>
+          <p><strong>B.IT (Hons) Cyber Security</strong> — UPTM Kuala Lumpur (Asas keselamatan, analisis risiko &amp; sistem)</p>
+        </div>
+        <div class="resume-box">
+          <h3>Pengalaman &amp; Kemahiran</h3>
+          <ul>
+            <li>Latihan Industri IT Support &amp; Ops — PC Rent Sdn Bhd (diagnostik, dokumentasi &amp; sokongan pengguna)</li>
+            <li>Pembangunan bahan pembelajaran digital, struktur UI &amp; visualisasi/3D asas</li>
+            <li>Troubleshooting sistematik, rangkaian asas &amp; koordinasi pasukan</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="game-zone">
+    <div class="container">
+      <span class="section-label">Zon Interaktif</span>
+      <h2 class="section-title">MAIN GAME: UJI KEFAHAMAN UBD</h2>
+      <p class="section-sub">
+        Uji kefahaman anda terhadap keputusan reka bentuk UbD. Setiap pilihan disertakan rasional ringkas supaya
+        kuiz ini berfungsi sebagai alat pembelajaran, bukan sekadar skor.
+      </p>
+      <div class="game-card">
+        <div class="quiz-meta" id="quiz-meta">MOD LATIHAN • UBD</div>
+        <div id="quiz-question" class="quiz-q">Memuatkan soalan...</div>
+        <div id="quiz-options" class="quiz-opts"></div>
+        <div id="quiz-feedback" class="quiz-fb"></div>
+        <button id="quiz-next" class="btn" style="display:none; margin-top:16px;">Soalan Seterusnya →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-sec" id="media">
     <div class="container">
       <span class="section-label">07 — Multimedia &amp; Interaktiviti</span>
       <h2 class="section-title">VIDEO &amp; MAKLUM BALAS</h2>
@@ -17,3 +719,185 @@
       </div>
     </div>
   </section>
+
+  <section class="bg-sec" id="conclusion">
+    <div class="container">
+      <span class="section-label">08 — Kesimpulan</span>
+      <h2 class="section-title">PERJALANAN YANG BERMAKNA.</h2>
+      <p>
+        Portfolio ini bukan titik penamat, tetapi garis dasar untuk iterasi seterusnya. Dengan mengekalkan
+        penjajaran UbD, memilih teknologi secara berhemah, dan mendengar konteks komuniti, saya berharap dapat
+        membina pengalaman pembelajaran yang lebih jujur, berdaya tahan, dan bermakna.
+      </p>
+      <a href="#home" class="btn">KEMBALI KE ATAS ↑</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>PORTFOLIO REFLEKSI DIGITAL | <span>PQI6004</span> • UNIVERSITI MALAYA</p>
+  </footer>
+
+  <script>
+    // Reading progress bar
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
+      progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
+
+    // UbD Tab switcher
+    const tabData = {
+      stage1: {
+        title: 'Stage 1 — Desired Results',
+        text: 'Menetapkan kefahaman mendalam (enduring understandings), soalan pencetus (essential questions), dan sasaran kompetensi yang mesti dibawa keluar oleh pelajar.',
+        bullets: [
+          'Fokus kepada prinsip yang boleh dipindahkan ke konteks baharu.',
+          'Mengelakkan senarai fakta terpisah yang cepat dilupakan.'
+        ]
+      },
+      stage2: {
+        title: 'Stage 2 — Assessment Evidence',
+        text: 'Menentukan bukti pentaksiran yang sahih (prestasi, kuiz, refleksi) sebelum merancang aktiviti harian agar penilaian benar-benar mengukur kefahaman.',
+        bullets: [
+          'Gabungkan tugasan prestasi terbuka dengan semakan formatif ringkas.',
+          'Kriteria kejayaan selari dengan Stage 1.'
+        ]
+      },
+      stage3: {
+        title: 'Stage 3 — Learning Plan',
+        text: 'Merancang urutan aktiviti, perancah (scaffolding), dan integrasi teknologi yang menyokong pelajar mencapai bukti di Stage 2.',
+        bullets: [
+          'Urutan WHERETO: hala tuju, hook, penerokaan, refleksi, penyelarasan.',
+          'Sediakan sokongan berbeza mengikut tahap kesediaan.'
+        ]
+      }
+    };
+    const panel = document.getElementById('tabPanel');
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const item = tabData[btn.dataset.tab];
+        panel.innerHTML =
+          '<h3>' + item.title + '</h3>' +
+          '<p>' + item.text + '</p>' +
+          '<ul>' + item.bullets.map(x => '<li>' + x + '</li>').join('') + '</ul>';
+      });
+    });
+
+    // Reflection filter chips
+    const topicCards = document.querySelectorAll('#reflection .card');
+    document.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        const f = chip.dataset.filter;
+        topicCards.forEach(c => {
+          c.classList.toggle('dimmed', f !== 'all' && c.dataset.topic !== f);
+        });
+      });
+    });
+
+    // Reveal on scroll
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.card').forEach(c => obs.observe(c));
+
+    // Quiz Game (UbD)
+    const quizData = [
+      {
+        q: "Apakah langkah PERTAMA dalam reka bentuk terbalik (UbD)?",
+        opts: ["Memilih aktiviti menyeronokkan", "Menentukan hasil pembelajaran & kefahaman (Desired Results)", "Menyediakan slaid PowerPoint"],
+        ans: 1,
+        note: "UbD bermula dengan Stage 1 supaya aktiviti tidak terpisah daripada matlamat."
+      },
+      {
+        q: "Dalam UbD, apakah tujuan Stage 2 (Assessment Evidence)?",
+        opts: ["Menentukan bukti pentaksiran bahawa pelajar benar-benar faham", "Menghias bilik darjah", "Menambah kerja rumah tanpa tujuan"],
+        ans: 0,
+        note: "Bukti pentaksiran menjelaskan rupa kefahaman sebelum sesi bermula."
+      },
+      {
+        q: "Bilakah teknologi seperti GeoGebra atau Educaplay paling berkesan?",
+        opts: ["Bila ia paling rumit", "Bila ia selari dengan objektif & tahap pelajar", "Bila digunakan tanpa arahan jelas"],
+        ans: 1,
+        note: "Alat digital terbaik mengurangkan geseran konsep, bukan menambah beban."
+      },
+      {
+        q: "Apakah nilai utama pembelajaran kontekstual & komuniti dalam refleksi pendidik?",
+        opts: ["Menggantikan pentaksiran sepenuhnya", "Menghubungkan konsep dengan realiti & maklum balas sebenar", "Mengurangkan perbincangan kelas"],
+        ans: 1,
+        note: "Konteks sebenar membantu pemindahan ilmu dan empati terhadap pelajar."
+      }
+    ];
+
+    let idx = 0, score = 0;
+    const metaEl = document.getElementById('quiz-meta');
+    const qEl = document.getElementById('quiz-question');
+    const oEl = document.getElementById('quiz-options');
+    const fEl = document.getElementById('quiz-feedback');
+    const nBtn = document.getElementById('quiz-next');
+
+    function loadQ() {
+      const item = quizData[idx];
+      metaEl.textContent = `SOALAN ${idx + 1} DARIPADA ${quizData.length} • SKOR: ${score}`;
+      qEl.textContent = item.q;
+      oEl.innerHTML = '';
+      fEl.textContent = '';
+      nBtn.style.display = 'none';
+
+      item.opts.forEach((opt, i) => {
+        const b = document.createElement('button');
+        b.className = 'quiz-opt';
+        b.textContent = opt;
+        b.onclick = () => {
+          document.querySelectorAll('.quiz-opt').forEach(x => x.disabled = true);
+          if (i === item.ans) {
+            b.classList.add('correct');
+            score++;
+            fEl.textContent = '✅ Tepat — ' + item.note;
+          } else {
+            b.classList.add('wrong');
+            oEl.children[item.ans].classList.add('correct');
+            fEl.textContent = '❌ Kurang tepat — ' + item.note;
+          }
+          metaEl.textContent = `SOALAN ${idx + 1} DARIPADA ${quizData.length} • SKOR: ${score}`;
+          nBtn.style.display = 'inline-block';
+        };
+        oEl.appendChild(b);
+      });
+    }
+
+    function resetQuiz() {
+      idx = 0;
+      score = 0;
+      nBtn.textContent = 'Soalan Seterusnya →';
+      nBtn.onclick = handleNext;
+      loadQ();
+    }
+
+    function handleNext() {
+      idx++;
+      if (idx < quizData.length) {
+        loadQ();
+      } else {
+        metaEl.textContent = 'SELESAI • RINGKASAN UBD';
+        qEl.textContent = `Skor akhir anda: ${score} / ${quizData.length}`;
+        oEl.innerHTML = '';
+        fEl.textContent = score >= 3
+          ? 'Kefahaman penjajaran UbD anda sangat kukuh.'
+          : 'Ulang semula tab Stage 1–3 di atas untuk mengukuhkan penjajaran.';
+        nBtn.textContent = 'Main Semula ↻';
+        nBtn.onclick = resetQuiz;
+      }
+    }
+
+    nBtn.onclick = handleNext;
+    loadQ();
+  </script>
+</body>
+</html>

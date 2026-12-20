@@ -418,6 +418,33 @@
     .media-card { background: var(--card); border: 1px dashed var(--accent); border-radius: 4px; padding: 26px; text-align: center; }
     .media-card h3 { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
     .media-card p { font-size: 13.8px; color: var(--muted); }
+    .infographic-img {
+      width: 100%;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      margin-top: 14px;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    /* LIGHTBOX */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(0, 0, 0, 0.9);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
 
     #conclusion p { max-width: 740px; margin: 0 auto 18px; color: var(--muted); font-size: 14.8px; }
     footer { text-align: center; padding: 26px 6%; background: #060808; color: var(--muted); font-size: 11.5px; letter-spacing: 1.2px; text-transform: uppercase; }
@@ -714,11 +741,21 @@
         </div>
         <div class="media-card">
           <h3>Infografik / Mind Map</h3>
-          <p>Peta konsep hubungan UbD, teknologi, dan komuniti. Muat naik melalui <strong>Insert → Images</strong>.</p>
+          <p>Peta konsep hubungan UbD, teknologi, dan komuniti. Klik gambar untuk besarkan.</p>
+          <img
+            src="mindmap-pqi6004.png"
+            alt="Infografik Mind Map PQI6004"
+            class="infographic-img"
+            onclick="openLightbox(this.src)"
+          />
         </div>
       </div>
     </div>
   </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Paparan penuh Infografik Mind Map" />
+  </div>
 
   <section class="bg-sec" id="conclusion">
     <div class="container">
@@ -745,6 +782,17 @@
       const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
       progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
     }, { passive: true });
+
+    // Lightbox for infographic
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    function openLightbox(src) {
+      lightboxImg.src = src;
+      lightbox.classList.add('open');
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+    }
 
     // UbD Tab switcher
     const tabData = {

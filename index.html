@@ -223,28 +223,6 @@
       font-size: 15.2px;
       margin-bottom: 24px;
     }
-    .kpi-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 12px;
-      max-width: 780px;
-      margin-bottom: 26px;
-    }
-    .kpi {
-      background: rgba(12, 16, 16, 0.86);
-      border: 1px solid var(--border);
-      border-top: 2px solid var(--accent);
-      padding: 12px 14px;
-      border-radius: 3px;
-    }
-    .kpi strong {
-      display: block;
-      font-family: 'Anton', Impact, sans-serif;
-      font-size: 20px;
-      color: var(--white);
-      letter-spacing: 0.6px;
-    }
-    .kpi span { font-size: 12px; color: var(--muted); }
 
     .btn {
       display: inline-block;
@@ -485,11 +463,6 @@
         berasaskan <em>Understanding by Design (UbD)</em>, integrasi teknologi pendidikan, serta pembelajaran
         kontekstual dan komuniti.
       </p>
-      <div class="kpi-strip">
-        <div class="kpi"><strong>3 TERAS</strong><span>UbD, Teknologi &amp; Komuniti</span></div>
-        <div class="kpi"><strong>3 PERINGKAT</strong><span>Backward Design Lengkap</span></div>
-        <div class="kpi"><strong>4 SOALAN</strong><span>Kuiz Diagnostik Interaktif</span></div>
-      </div>
       <a href="#reflection" class="btn">TEROKA REFLEKSI →</a>
     </div>
   </header>
@@ -714,7 +687,7 @@
       <span class="section-label">Zon Interaktif</span>
       <h2 class="section-title">MAIN GAME: UJI KEFAHAMAN UBD</h2>
       <p class="section-sub">
-        Uji kefahaman anda terhadap keputusan reka bentuk UbD. Setiap pilihan disertakan rasional ringkas supaya
+        Uji kefahaman anda terhadap keputusan reka bentuk UbD melalui 10 soalan. Setiap pilihan disertakan rasional ringkas supaya
         kuiz ini berfungsi sebagai alat pembelajaran, bukan sekadar skor.
       </p>
       <div class="game-card">
@@ -855,7 +828,7 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.card').forEach(c => obs.observe(c));
 
-    // Quiz Game (UbD)
+    // Quiz Game (UbD) - 10 Soalan
     const quizData = [
       {
         q: "Apakah langkah PERTAMA dalam reka bentuk terbalik (UbD)?",
@@ -880,6 +853,42 @@
         opts: ["Menggantikan pentaksiran sepenuhnya", "Menghubungkan konsep dengan realiti & maklum balas sebenar", "Mengurangkan perbincangan kelas"],
         ans: 1,
         note: "Konteks sebenar membantu pemindahan ilmu dan empati terhadap pelajar."
+      },
+      {
+        q: "Apakah fungsi 'Essential Questions' (soalan pencetus) dalam Stage 1 UbD?",
+        opts: ["Mendapat satu jawapan pendek ya/tidak", "Merangsang pemikiran mendalam dan siasatan berterusan", "Menggantikan nota buku teks sepenuhnya"],
+        ans: 1,
+        note: "Soalan pencetus yang baik tiada satu jawapan mudah dan mendorong penerokaan konsep."
+      },
+      {
+        q: "Mengapakah Stage 3 (Learning Plan) dirancang PALING AKHIR dalam UbD?",
+        opts: ["Supaya aktiviti selari dengan matlamat dan bukti pentaksiran", "Supaya guru boleh skip pentaksiran", "Kerana aktiviti tidak penting"],
+        ans: 0,
+        note: "Apabila matlamat dan bukti sudah jelas, aktiviti yang dipilih akan lebih berfokus."
+      },
+      {
+        q: "Apakah contoh semakan kefahaman formatif ringkas semasa kelas?",
+        opts: ["Peperiksaan akhir semester", "Exit ticket atau kuiz pendek 2–3 soalan", "Menulis laporan 20 muka surat"],
+        ans: 1,
+        note: "Semakan formatif pantas membantu guru mengesan miskonsepsi lebih awal."
+      },
+      {
+        q: "Apakah maksud 'WHERETO' dalam Stage 3 UbD?",
+        opts: ["Senarai nama pelajar dalam kelas", "Kerangka urutan untuk merancang pengalaman belajar yang berkesan", "Format fail untuk menyimpan slaid"],
+        ans: 1,
+        note: "WHERETO membantu guru menyusun hala tuju, hook, penerokaan, dan refleksi pelajar."
+      },
+      {
+        q: "Bagaimanakah cara terbaik mengelakkan beban kognitif berlebihan apabila guna alat digital?",
+        opts: ["Guna banyak aplikasi serentak dalam satu masa", "Beri arahan ringkas dan fokus kepada satu konsep utama", "Sembunyikan arahan tugasan"],
+        ans: 1,
+        note: "Antara muka yang ringkas dan arahan jelas membantu pelajar fokus pada isi pelajaran."
+      },
+      {
+        q: "Apakah ciri utama tugasan pentaksiran autentik?",
+        opts: ["Hanya menyalin definisi daripada buku", "Menghubungkan ilmu dengan situasi atau masalah dunia sebenar", "Soalan hafalan semata-mata"],
+        ans: 1,
+        note: "Pentaksiran autentik menilai kebolehan pelajar memindahkan ilmu ke konteks sebenar."
       }
     ];
 
@@ -936,7 +945,7 @@
         metaEl.textContent = 'SELESAI • RINGKASAN UBD';
         qEl.textContent = `Skor akhir anda: ${score} / ${quizData.length}`;
         oEl.innerHTML = '';
-        fEl.textContent = score >= 3
+        fEl.textContent = score >= 7
           ? 'Kefahaman penjajaran UbD anda sangat kukuh.'
           : 'Ulang semula tab Stage 1–3 di atas untuk mengukuhkan penjajaran.';
         nBtn.textContent = 'Main Semula ↻';

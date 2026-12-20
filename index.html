@@ -10,7 +10,7 @@
     :root {
       --bg: #090c0c;
       --surface: #101515;
-      --card: rgba(16, 22, 22, 0.88);
+      --card: rgba(16, 22, 22, 0.90);
       --border: #253333;
       /* Tukar kepada #d92626 untuk gaya merah poster */
       --accent: #1d63dc;
@@ -95,34 +95,14 @@
     }
     .nav-links a:hover { color: var(--white); }
 
-    /* SECTIONS & IMAGE BACKGROUNDS */
+    /* SECTIONS & BACKGROUNDS */
     .bg-sec {
       position: relative;
       background-color: var(--surface);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
       border-bottom: 1px solid var(--border);
-      overflow: hidden;
-      isolation: isolate;
-    }
-
-    .sec-bg-img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 20%;
-      opacity: 0.42;
-      filter: contrast(1.12) brightness(0.85) saturate(0.9);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .sec-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(9,12,12,0.58) 0%, rgba(9,12,12,0.48) 55%, rgba(9,12,12,0.78) 100%);
-      pointer-events: none;
-      z-index: 1;
     }
 
     section, header.hero {
@@ -168,27 +148,55 @@
       min-height: 550px;
       display: flex;
       align-items: center;
+      background-image:
+        linear-gradient(90deg, rgba(9,12,12,0.88) 0%, rgba(9,12,12,0.62) 58%, rgba(9,12,12,0.80) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80');
     }
-    #home .sec-bg-img {
-      opacity: 0.48;
-      object-position: center 15%;
+    #about {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.86), rgba(9,12,12,0.78) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80');
     }
-    #home .sec-overlay {
-      background: linear-gradient(90deg, rgba(9,12,12,0.84) 0%, rgba(9,12,12,0.58) 58%, rgba(9,12,12,0.78) 100%);
+    #reflection {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.88), rgba(9,12,12,0.78) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=80');
     }
-
-    #game-zone .sec-bg-img {
-      opacity: 0.36;
+    #ubd {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.87), rgba(9,12,12,0.79) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=80');
     }
-    #game-zone .sec-overlay {
-      background: radial-gradient(circle at 50% 20%, rgba(29,99,220,0.18) 0%, rgba(9,12,12,0.72) 65%, #090c0c 100%);
+    #growth {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.87), rgba(9,12,12,0.79) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80');
     }
-
+    #application {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.88), rgba(9,12,12,0.78) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80');
+    }
+    #resume {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.88), rgba(9,12,12,0.80) 55%, rgba(9,12,12,0.93)),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80');
+    }
+    #game-zone {
+      background-image:
+        radial-gradient(circle at 50% 20%, rgba(29,99,220,0.16) 0%, rgba(9,12,12,0.78) 60%, #090c0c 98%),
+        url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80');
+    }
+    #media {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.87), rgba(9,12,12,0.80) 55%, rgba(9,12,12,0.92)),
+        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+    }
     #conclusion {
       text-align: center;
-    }
-    #conclusion .sec-overlay {
-      background: radial-gradient(circle at center, rgba(29,99,220,0.22) 0%, rgba(9,12,12,0.84) 80%);
+      background-image:
+        radial-gradient(circle at center, rgba(29,99,220,0.20) 0%, rgba(9,12,12,0.88) 80%),
+        url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=80');
     }
 
     /* HERO */
@@ -227,7 +235,7 @@
       margin-bottom: 26px;
     }
     .kpi {
-      background: rgba(12, 16, 16, 0.86);
+      background: rgba(12, 16, 16, 0.88);
       border: 1px solid var(--border);
       border-top: 2px solid var(--accent);
       padding: 12px 14px;
@@ -444,8 +452,6 @@
   </nav>
 
   <header class="hero bg-sec" id="home">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <div class="hero-tag">Diploma Pascasiswazah Pendidikan • Universiti Malaya</div>
       <h1>PERJALANAN SAYA<br>MENJADI PENDIDIK</h1>
@@ -466,8 +472,6 @@
   </header>
 
   <section class="bg-sec" id="about">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">01 — Pengenalan Diri</span>
       <div class="about-grid">
@@ -503,8 +507,6 @@
   </section>
 
   <section class="bg-sec" id="reflection">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">02 — Refleksi Pembelajaran</span>
       <h2 class="section-title">TIGA KONSEP UTAMA</h2>
@@ -564,8 +566,6 @@
   </section>
 
   <section class="bg-sec" id="ubd">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">03 — Kerangka Interaktif</span>
       <h2 class="section-title">BACKWARD DESIGN (UBD)</h2>
@@ -592,8 +592,6 @@
   </section>
 
   <section class="bg-sec" id="growth">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">04 — Perkembangan Diri</span>
       <h2 class="section-title">EVOLUSI PERJALANAN SAYA</h2>
@@ -627,8 +625,6 @@
   </section>
 
   <section class="bg-sec" id="application">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">05 — Aplikasi Pembelajaran</span>
       <h2 class="section-title">ILMU UNTUK MASA HADAPAN</h2>
@@ -666,8 +662,6 @@
   </section>
 
   <section class="bg-sec" id="resume">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">06 — Profil Profesional</span>
       <h2 class="section-title">RESUME RINGKAS</h2>
@@ -693,8 +687,6 @@
   </section>
 
   <section class="bg-sec" id="game-zone">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">Zon Interaktif</span>
       <h2 class="section-title">MAIN GAME: UJI KEFAHAMAN UBD</h2>
@@ -713,8 +705,6 @@
   </section>
 
   <section class="bg-sec" id="media">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">07 — Multimedia &amp; Interaktiviti</span>
       <h2 class="section-title">VIDEO &amp; MAKLUM BALAS</h2>
@@ -739,8 +729,6 @@
   </section>
 
   <section class="bg-sec" id="conclusion">
-    <img src="Code_Generated_Image.jpeg" alt="" aria-hidden="true" class="sec-bg-img" />
-    <div class="sec-overlay" aria-hidden="true"></div>
     <div class="container">
       <span class="section-label">08 — Kesimpulan</span>
       <h2 class="section-title">PERJALANAN YANG BERMAKNA.</h2>

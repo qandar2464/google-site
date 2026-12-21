@@ -38,25 +38,29 @@
           <p>Short reflection video capturing my main takeaway from PQI6004.</p>
           <div class="video-embed">
             <video controls playsinline preload="metadata">
-              <source src="key-takeaway.mp4" type="video/mp4">
+              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/mp4">
+              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/quicktime">
               Your browser does not support this video format.
             </video>
           </div>
         </div>
         <div class="media-card">
           <h3>Infographic / Mind Map</h3>
-          <p>Visual concept map motion/file (<code>419b2111ad3247e8b6a10fa7c0b4de1e.mov</code>).</p>
-          <div class="video-embed">
-            <video controls autoplay loop muted playsinline preload="metadata">
-              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/quicktime">
-              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/mp4">
-              Your browser does not support this video format.
-            </video>
-          </div>
+          <p>Visual concept map summarising curriculum design. Click to enlarge.</p>
+          <img
+            src="Gemini_Generated_Image_cb7d223ab20ddc0b.jpeg"
+            alt="PQI6004 Curriculum Design Mind Map Infographic"
+            class="infographic-img"
+            onclick="openLightbox(this.src)"
+          />
         </div>
       </div>
     </div>
   </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Full view of Mind Map Infographic" />
+  </div>
 
   <section class="bg-sec" id="conclusion">
     <div class="container">

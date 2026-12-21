@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reflection Portfolio | PQI6004 — Muhammad Hafiz Esqandar</title>
+  <title>Curriculum Design Reflection Portfolio | PQI6004 — Muhammad Hafiz Esqandar</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap');
 
@@ -107,7 +107,7 @@
       position: absolute;
       top: 100%;
       right: 7%;
-      min-width: 210px;
+      min-width: 220px;
       background: rgba(9, 12, 12, 0.98);
       border: 1px solid var(--border);
       border-top: 2px solid var(--accent);
@@ -118,9 +118,7 @@
       gap: 2px;
       box-shadow: 0 12px 28px rgba(0,0,0,0.65);
     }
-    .nav-links.open {
-      display: flex;
-    }
+    .nav-links.open { display: flex; }
     .nav-links a {
       display: block;
       padding: 10px 20px;
@@ -199,7 +197,7 @@
         linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.84) 55%, rgba(9,12,12,0.95)),
         url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=80');
     }
-    #ubd {
+    #models {
       background-image:
         linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.85) 55%, rgba(9,12,12,0.95)),
         url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=80');
@@ -335,6 +333,7 @@
     }
 
     /* CARDS */
+    .cards-2x2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
     .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
     .card {
       background: var(--card);
@@ -355,7 +354,7 @@
     .card p:last-child { margin-bottom: 0; }
     .card-note { font-size: 12.8px; color: var(--silver); border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; }
 
-    /* UBD INTERACTIVE TABS */
+    /* INTERACTIVE TABS */
     .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
     .tab-btn {
       background: var(--card);
@@ -505,8 +504,8 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">Profile</a></li>
-      <li><a href="#reflection">Reflection</a></li>
-      <li><a href="#ubd">UbD</a></li>
+      <li><a href="#reflection">4 Reflections</a></li>
+      <li><a href="#models">Models</a></li>
       <li><a href="#growth">Evolution</a></li>
       <li><a href="#resume">Resume</a></li>
       <li><a href="#game-zone">Game</a></li>
@@ -516,16 +515,16 @@
 
   <header class="hero bg-sec" id="home">
     <div class="container">
-      <div class="hero-tag">Diploma in Education (DPP) • Universiti Malaya</div>
-      <h1>MY JOURNEY<br>TO BECOMING AN EDUCATOR</h1>
+      <div class="hero-tag">Postgraduate Diploma in Education (DPP) • Universiti Malaya</div>
+      <h1>CURRICULUM DESIGN<br>REFLECTION PORTFOLIO</h1>
       <p>
         Digital reflection portfolio by <strong>Muhammad Hafiz Esqandar bin Asmadi</strong> for
-        <strong>PQI6004</strong> (Assignment 1 — 20% weighting). This site connects hands-on experience
-        in cyber security and IT operations with structured lesson planning grounded in
-        <em>Understanding by Design (UbD)</em>, educational technology integration, and learner-responsive
-        context.
+        <strong>PQI6004</strong> (Assignment 1 — 20% weighting). This site explores four core pillars
+        of curriculum design: the evolution of the Malaysian school curriculum, the four curriculum
+        design orientations, key curriculum theories and models, and digital learning curriculum &amp;
+        environments.
       </p>
-      <a href="#reflection" class="btn">EXPLORE REFLECTION →</a>
+      <a href="#reflection" class="btn">EXPLORE 4 REFLECTIONS →</a>
     </div>
   </header>
 
@@ -543,15 +542,14 @@
         <div>
           <h2 class="section-title">HELLO &amp; WELCOME.</h2>
           <p style="color:var(--muted);margin-bottom:14px;">
-            Welcome to my reflection portfolio. As a trainee in the Postgraduate Diploma in Education (DPP)
-            at Universiti Malaya, I view the transition from IT and cyber security into the classroom not as
-            a sudden detour, but as a wider responsibility: breaking down complex systems into steps people
-            can genuinely understand.
+            Welcome to my PQI6004 curriculum design reflection portfolio. As a trainee in the Postgraduate
+            Diploma in Education (DPP) at Universiti Malaya, I view the transition from IT and cyber
+            security into the classroom as a natural progression: designing structured learning systems
+            where content, values, pedagogy, and technology work in alignment.
           </p>
           <p style="color:var(--muted);">
-            In modern education, learners need more than raw access to information—they need frameworks to
-            evaluate, test, and transfer ideas. This portfolio documents how analytical discipline, empathy,
-            and ongoing reflection shape my educator identity.
+            Understanding how curriculum evolves—from foundational literacy to holistic, 21st-century
+            readiness—helps me make more intentional decisions as a future educator.
           </p>
           <div class="info-box">
             <p><b>Name:</b> Muhammad Hafiz Esqandar bin Asmadi</p>
@@ -567,84 +565,94 @@
 
   <section class="bg-sec" id="reflection">
     <div class="container">
-      <span class="section-label">02 — Learning Reflection</span>
-      <h2 class="section-title">THREE CORE CONCEPTS</h2>
+      <span class="section-label">02 — Four Core Reflections</span>
+      <h2 class="section-title">CURRICULUM DESIGN PILLARS</h2>
       <p class="section-sub">
-        Use the filters below to highlight a specific focus area. Each concept is evaluated not only in
-        theory, but through its impact on instructional design and student engagement.
+        Use the filters below to highlight each reflection area. Together, these four pillars frame how
+        I understand, plan, and evaluate curriculum in practice.
       </p>
       <div class="filters">
         <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="ubd">UbD</button>
-        <button class="chip" data-filter="tech">Technology</button>
-        <button class="chip" data-filter="community">Learners &amp; Context</button>
+        <button class="chip" data-filter="evolution">Malaysia Evolution</button>
+        <button class="chip" data-filter="orientations">4 Orientations</button>
+        <button class="chip" data-filter="models">Theories &amp; Models</button>
+        <button class="chip" data-filter="digital">Digital Curriculum</button>
       </div>
-      <div class="cards-3">
-        <div class="card" data-topic="ubd">
+      <div class="cards-2x2">
+        <div class="card" data-topic="evolution">
           <span class="card-num">REFLECTION 01</span>
-          <h3>Understanding by Design</h3>
+          <h3>Curriculum Development in Malaysia</h3>
           <p>
-            Backward design challenges the habit of starting with activities and asks first: what enduring
-            understandings should still matter long after the lesson ends?
+            Tracing the evolution from <strong>KLSR (1960s–1982)</strong>—which was content- and
+            exam-oriented, teacher-centred, and focused on basic literacy—to modern standards-based
+            frameworks such as <strong>KSSM</strong> reveals a steady shift toward holistic,
+            21st-century readiness.
           </p>
-          <p>
-            When assessment evidence is framed upfront, every task serves a clear purpose rather than filling
-            airtime or inflating slide counts.
-          </p>
-          <div class="card-note">Implication: Lock rubrics and essential questions before selecting tools.</div>
+          <div class="card-note">Key insight: Modern curriculum balances foundational mastery with critical thinking and character development.</div>
         </div>
-        <div class="card" data-topic="tech">
+        <div class="card" data-topic="orientations">
           <span class="card-num">REFLECTION 02</span>
-          <h3>Technology Integration</h3>
+          <h3>Four Curriculum Design Orientations</h3>
           <p>
-            Working with tools such as Educaplay and GeoGebra shows that pedagogical value depends on
-            alignment rather than interface complexity. Heavy tools can increase cognitive load and obscure
-            core ideas.
+            Curriculum design is the intentional organisation of learning experiences to achieve
+            educational outcomes. Effective designers draw on all four orientations:
+            <strong>Structure-oriented</strong> (sequence and progression),
+            <strong>Value-oriented</strong> (moral, ethical, cultural, and holistic character formation),
+            <strong>Content-oriented</strong> (subject mastery), and
+            <strong>Process-oriented</strong> (how learners inquire and construct meaning).
           </p>
-          <p>
-            Technology works best when it provides rapid feedback, visualises change, and lets learners
-            experiment safely.
-          </p>
-          <div class="card-note">Implication: Prioritise concise instructions and formative checks.</div>
+          <div class="card-note">Key insight: No single orientation is sufficient alone—combine all four intentionally.</div>
         </div>
-        <div class="card" data-topic="community">
+        <div class="card" data-topic="models">
           <span class="card-num">REFLECTION 03</span>
-          <h3>Learner Readiness &amp; Context</h3>
+          <h3>Curriculum Theories &amp; Models</h3>
           <p>
-            Classroom and community work exposes the gap between planner assumptions and learner realities.
-            Differences in pace, prior knowledge, and readiness require deliberate flexibility.
+            <strong>Curriculum theory</strong> provides guiding principles on what, why, and how to
+            teach and assess, while a <strong>curriculum model</strong> turns those principles into an
+            organised framework. Comparing the <strong>Tyler Model (1949)</strong>,
+            <strong>Taba Model (1962)</strong>, <strong>Understanding by Design (UbD)</strong>, and
+            <strong>Outcome-Based Education (OBE)</strong> helps educators make logical, aligned
+            decisions.
           </p>
+          <div class="card-note">Key insight: Choose the model that best aligns aims, learning activities, and assessment evidence.</div>
+        </div>
+        <div class="card" data-topic="digital">
+          <span class="card-num">REFLECTION 04</span>
+          <h3>Digital Learning Curriculum &amp; Environment</h3>
           <p>
-            Honest post-session reflection helps me adjust pacing, clarify examples, and build a more
-            inclusive learning space.
+            <strong>Digital learning</strong> refers to teaching and learning experiences enhanced by
+            digital technologies, whereas <strong>digital curriculum</strong> is the intentional design,
+            development, organisation, and delivery of learning content in digital form.
           </p>
-          <div class="card-note">Implication: Provide tiered scaffolding aligned to learner pace.</div>
+          <div class="card-note">Key insight: Meaningful digital learning requires technology, pedagogy, and content to stay aligned.</div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bg-sec" id="ubd">
+  <section class="bg-sec" id="models">
     <div class="container">
       <span class="section-label">03 — Interactive Framework</span>
-      <h2 class="section-title">BACKWARD DESIGN (UBD)</h2>
+      <h2 class="section-title">CURRICULUM MODELS EXPLORER</h2>
       <p class="section-sub">
-        Select a stage below to inspect how each phase supports a coherent learning unit.
+        Select a model below to inspect its core focus and how it supports coherent curriculum design.
       </p>
       <div class="tabs">
-        <button class="tab-btn active" data-tab="stage1">Stage 1: Desired Results</button>
-        <button class="tab-btn" data-tab="stage2">Stage 2: Evidence</button>
-        <button class="tab-btn" data-tab="stage3">Stage 3: Learning Plan</button>
+        <button class="tab-btn active" data-tab="tyler">Tyler Model (1949)</button>
+        <button class="tab-btn" data-tab="taba">Taba Model (1962)</button>
+        <button class="tab-btn" data-tab="ubd">Understanding by Design</button>
+        <button class="tab-btn" data-tab="obe">Outcome-Based Education</button>
       </div>
       <div class="tab-panel" id="tabPanel">
-        <h3>Stage 1 — Desired Results</h3>
+        <h3>Tyler Model (Ralph Tyler, 1949) — Objectives / Rationale</h3>
         <p>
-          Defines enduring understandings, essential questions, and target competencies learners should carry
-          forward.
+          A top-down, logical framework anchored around four fundamental questions: defining
+          educational purposes, selecting learning experiences, organising those experiences, and
+          evaluating whether the purposes were attained.
         </p>
         <ul>
-          <li>Focuses on transferable principles rather than isolated trivia.</li>
-          <li>Prevents activity-first planning detached from outcomes.</li>
+          <li>Clarifies aims before selecting classroom content or activities.</li>
+          <li>Ensures evaluation directly measures stated learning objectives.</li>
         </ul>
       </div>
     </div>
@@ -655,28 +663,28 @@
       <span class="section-label">04 — Personal Growth</span>
       <h2 class="section-title">MY EVOLUTION</h2>
       <p class="section-sub">
-        Growth across PQI6004 is tracked through shifts in how I reason, structure materials, and facilitate.
+        How PQI6004 reshaped my perspective on curriculum, instruction, and learner readiness.
       </p>
       <div class="growth-list">
         <div class="growth-item">
-          <h3>Knowledge</h3>
+          <h3>Curriculum Literacy</h3>
           <p>
-            Moving beyond chapter-by-chapter delivery, I now see the structural link between desired results,
-            authentic evidence, and learning experiences under UbD.
+            Moving beyond teaching isolated chapters, I now recognise how historical shifts (KLSR to
+            KSSM), design orientations, and curriculum models shape every decision inside the classroom.
           </p>
         </div>
         <div class="growth-item">
-          <h3>Skills</h3>
+          <h3>Design Skills</h3>
           <p>
-            Greater ability to translate technical concepts into clear visual documentation, unit maps, and
-            structured sessions that balance aesthetics with readability.
+            Greater ability to organise learning experiences systematically—balancing structure, values,
+            content, and process while integrating digital tools with clear pedagogical purpose.
           </p>
         </div>
         <div class="growth-item">
-          <h3>Confidence</h3>
+          <h3>Confidence as an Educator</h3>
           <p>
-            More comfortable welcoming feedback, revising plans when misconceptions surface, and staying
-            composed while managing group dynamics.
+            More confident justifying curriculum choices using recognised models (Tyler, Taba, UbD, OBE)
+            and refining lessons based on authentic learner feedback.
           </p>
         </div>
       </div>
@@ -688,35 +696,35 @@
       <span class="section-label">05 — Future Application</span>
       <h2 class="section-title">CARRYING THE LEARNING FORWARD</h2>
       <p class="section-sub">
-        How these principles will translate into classroom instruction, training, and student development.
+        How these four curriculum reflections will guide my future teaching practice.
       </p>
       <div class="cards-3">
         <div class="card">
           <span class="card-num">01</span>
-          <h3>Instruction</h3>
+          <h3>Balanced Planning</h3>
           <p>
-            Draft a compact alignment map before each unit—goals, evidence, and activities—to diagnose gaps
-            quickly when student work falls short.
+            Combine all four design orientations so lessons build conceptual progression, subject mastery,
+            critical inquiry, and positive values together.
           </p>
         </div>
         <div class="card">
           <span class="card-num">02</span>
-          <h3>Educational Technology</h3>
+          <h3>Aligned Models</h3>
           <p>
-            Pair lightweight simulations, labelled visuals, and short formative checks (such as exit tickets)
-            to catch misconceptions early.
+            Apply Tyler, Taba, UbD, and OBE principles to keep aims, learning activities, and assessment
+            evidence tightly connected.
           </p>
         </div>
         <div class="card">
           <span class="card-num">03</span>
-          <h3>Student Development</h3>
+          <h3>Purposeful Digital Design</h3>
           <p>
-            Design scenario-based tasks that encourage justification, digital ethics, and self-reflection for
-            unstructured problems.
+            Select digital platforms that genuinely align technology, pedagogy, and content—reducing
+            extraneous cognitive load for learners.
           </p>
         </div>
       </div>
-      <div class="quote">"An educator does not merely teach for today, but guides generations for tomorrow."</div>
+      <div class="quote">"An educator does not merely teach for today, but designs meaningful learning for tomorrow."</div>
     </div>
   </section>
 
@@ -725,7 +733,7 @@
       <span class="section-label">06 — Professional Profile</span>
       <h2 class="section-title">RESUME SUMMARY</h2>
       <p class="section-sub">
-        Academic and operational background supporting my systematic approach to teaching.
+        Academic and operational background supporting my systematic approach to curriculum design.
       </p>
       <div class="resume-grid">
         <div class="resume-box">
@@ -749,13 +757,13 @@
   <section class="bg-sec" id="game-zone">
     <div class="container">
       <span class="section-label">Interactive Zone</span>
-      <h2 class="section-title">PLAY GAME: UBD ALIGNMENT CHECK</h2>
+      <h2 class="section-title">PLAY GAME: CURRICULUM DESIGN QUIZ</h2>
       <p class="section-sub">
-        Test your grasp of UbD design decisions across 10 questions. Each option includes a short rationale
-        so the quiz works as a learning aid rather than a simple score.
+        Test your understanding across all four curriculum reflection pillars with 10 questions and
+        instant feedback.
       </p>
       <div class="game-card">
-        <div class="quiz-meta" id="quiz-meta">PRACTICE MODE • UBD</div>
+        <div class="quiz-meta" id="quiz-meta">PRACTICE MODE • CURRICULUM DESIGN</div>
         <div id="quiz-question" class="quiz-q">Loading question...</div>
         <div id="quiz-options" class="quiz-opts"></div>
         <div id="quiz-feedback" class="quiz-fb"></div>
@@ -767,15 +775,14 @@
   <section class="bg-sec" id="media">
     <div class="container">
       <span class="section-label">07 — Multimedia &amp; Interactivity</span>
-      <h2 class="section-title">VIDEO &amp; FEEDBACK</h2>
+      <h2 class="section-title">VIDEO &amp; INFOGRAPHIC</h2>
       <p class="section-sub">
-        Supporting media alongside the portfolio to reinforce visual evidence, spoken narrative, and reader
-        review.
+        Supporting media reinforcing my curriculum design reflection and concept mapping.
       </p>
       <div class="media-grid">
         <div class="media-card">
           <h3>Key Takeaway Video</h3>
-          <p>Short reflection video on planning lessons with one clear <em>key takeaway</em>.</p>
+          <p>Short reflection video capturing my main takeaway from PQI6004.</p>
           <div class="video-embed">
             <video controls playsinline preload="metadata">
               <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/mp4">
@@ -786,10 +793,10 @@
         </div>
         <div class="media-card">
           <h3>Infographic / Mind Map</h3>
-          <p>Concept map linking UbD, technology, and learner context. Click to enlarge.</p>
+          <p>Visual concept map summarising curriculum design. Click to enlarge.</p>
           <img
             src="Gemini_Generated_Image_f12ef30a048d193a%20(1).jpeg"
-            alt="PQI6004 Mind Map Infographic"
+            alt="PQI6004 Curriculum Design Mind Map Infographic"
             class="infographic-img"
             onclick="openLightbox(this.src)"
           />
@@ -807,9 +814,9 @@
       <span class="section-label">08 — Conclusion</span>
       <h2 class="section-title">A MEANINGFUL JOURNEY.</h2>
       <p>
-        This portfolio is a baseline rather than a finish line. By maintaining UbD alignment, choosing
-        technology deliberately, and adapting to learner readiness, I aim to build honest, resilient, and
-        meaningful learning experiences.
+        Curriculum design is never static. By understanding Malaysia's curriculum evolution, balancing
+        all four design orientations, applying sound curriculum models, and aligning digital learning
+        environments, I aim to create impactful learning experiences for future generations.
       </p>
       <a href="#home" class="btn">BACK TO TOP ↑</a>
     </div>
@@ -865,30 +872,38 @@
       lightbox.classList.remove('open');
     }
 
-    // UbD Tab switcher
+    // Curriculum Models Tab switcher
     const tabData = {
-      stage1: {
-        title: 'Stage 1 — Desired Results',
-        text: 'Defines enduring understandings, essential questions, and target competencies learners should carry forward.',
+      tyler: {
+        title: 'Tyler Model (Ralph Tyler, 1949) — Objectives / Rationale',
+        text: 'A top-down, logical framework anchored around four fundamental questions: defining educational purposes, selecting learning experiences, organising those experiences, and evaluating whether the purposes were attained.',
         bullets: [
-          'Focuses on transferable principles rather than isolated trivia.',
+          'Clarifies aims before selecting classroom content or activities.',
+          'Ensures evaluation directly measures stated learning objectives.'
+        ]
+      },
+      taba: {
+        title: 'Taba Model (Hilda Taba, 1962) — Grassroots Model',
+        text: 'An inductive, teacher-driven approach that begins in the classroom—diagnosing learner needs first and building up from specific teaching-learning units to a broader curriculum.',
+        bullets: [
+          'Empowers teachers as active curriculum developers.',
+          'Prioritises learners’ actual needs and classroom realities.'
+        ]
+      },
+      ubd: {
+        title: 'Understanding by Design (UbD) — Backward Design',
+        text: 'Starts from the end goal in three stages: identifying desired results, determining acceptable assessment evidence, and finally planning aligned learning experiences.',
+        bullets: [
+          'Focuses on enduring understandings and transfer of knowledge.',
           'Prevents activity-first planning detached from outcomes.'
         ]
       },
-      stage2: {
-        title: 'Stage 2 — Assessment Evidence',
-        text: 'Determines credible evidence (performance tasks, quizzes, reflections) before planning daily activities so assessment measures understanding.',
+      obe: {
+        title: 'Outcome-Based Education (OBE)',
+        text: 'Focuses strictly on clearly defined learning outcomes that learners must be able to demonstrate by the end of a course or programme, aligning teaching and assessment backward from those outcomes.',
         bullets: [
-          'Combines open performance tasks with concise formative checks.',
-          'Success criteria align directly with Stage 1.'
-        ]
-      },
-      stage3: {
-        title: 'Stage 3 — Learning Plan',
-        text: 'Sequences activities, scaffolding, and technology integration to help learners reach the evidence in Stage 2.',
-        bullets: [
-          'WHERETO flow: direction, hook, inquiry, reflection, refinement.',
-          'Provides differentiated support based on learner readiness.'
+          'Emphasises measurable competencies and student demonstration.',
+          'Encourages continuous quality improvement through alignment.'
         ]
       }
     };
@@ -926,67 +941,67 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.card').forEach(c => obs.observe(c));
 
-    // Quiz Game (UbD) - 10 Questions
+    // Curriculum Design Quiz - 10 Questions
     const quizData = [
       {
-        q: "What is the FIRST step in backward design (UbD)?",
-        opts: ["Picking fun activities", "Identifying desired results and understandings", "Preparing slide decks"],
+        q: "How is the KLSR (1960s–1982) in Malaysia best described?",
+        opts: ["Fully digital and student-led", "Content- and exam-oriented, focused on basic literacy", "Project-based with no exams"],
         ans: 1,
-        note: "UbD starts with Stage 1 so activities stay anchored to learning goals."
+        note: "KLSR was teacher-centred, exam-oriented, and focused on content mastery and basic education."
       },
       {
-        q: "In UbD, what is the purpose of Stage 2 (Assessment Evidence)?",
-        opts: ["Defining evidence that learners truly understand", "Decorating the classroom", "Adding homework without a goal"],
+        q: "What shift is represented in Malaysia's evolution from KLSR to KSSM?",
+        opts: ["Moving toward holistic, standards-based, 21st-century readiness", "Removing all subjects except reading", "Focusing only on memorisation"],
         ans: 0,
-        note: "Assessment evidence clarifies what understanding looks like before teaching begins."
+        note: "Malaysia's curriculum evolved from basic literacy toward holistic, 21st-century learning."
       },
       {
-        q: "When are tools like GeoGebra or Educaplay most effective?",
-        opts: ["When they are most complex", "When aligned with objectives and learner readiness", "When used without clear instructions"],
+        q: "Which curriculum orientation focuses on sequence and progression from simple to complex?",
+        opts: ["Value-oriented", "Structure-oriented", "Exam-oriented"],
         ans: 1,
-        note: "Effective digital tools reduce conceptual friction rather than adding load."
+        note: "Structure-oriented design emphasises organisation, sequence, and alignment of learning."
       },
       {
-        q: "What is the main value of learner context in educator reflection?",
-        opts: ["Replacing assessment entirely", "Connecting concepts to real pacing and feedback", "Reducing class discussion"],
-        ans: 1,
-        note: "Context supports transfer and empathy toward diverse learners."
-      },
-      {
-        q: "What is the role of Essential Questions in Stage 1 of UbD?",
-        opts: ["Eliciting a single yes/no answer", "Stimulating inquiry and enduring reasoning", "Replacing textbooks completely"],
-        ans: 1,
-        note: "Strong essential questions invite ongoing investigation rather than rote recall."
-      },
-      {
-        q: "Why is Stage 3 (Learning Plan) designed AFTER Stages 1 and 2 in UbD?",
-        opts: ["So activities align with goals and evidence", "So teachers can skip assessment", "Because activities do not matter"],
+        q: "What is the main focus of a value-oriented curriculum design?",
+        opts: ["Moral, ethical, cultural, and national values", "Only hardware specifications", "Speed of note-taking"],
         ans: 0,
-        note: "Clear targets and evidence keep instructional activities focused."
+        note: "Value-oriented design develops character, attitudes, worldview, and holistic growth."
       },
       {
-        q: "Which is an example of a quick formative understanding check?",
-        opts: ["End-of-semester exam", "A 2–3 question exit ticket", "A 20-page term paper"],
+        q: "What is the core difference between curriculum theory and a curriculum model?",
+        opts: ["They are identical with no difference", "Theory provides guiding principles; a model organises them into a framework", "A model replaces teaching completely"],
         ans: 1,
-        note: "Short formative checks help spot misconceptions early."
+        note: "Theory asks what/why/how to teach, while a model guides logical design decisions."
       },
       {
-        q: "What does WHERETO support in Stage 3 of UbD?",
-        opts: ["Student attendance rosters", "Sequencing engaging, aligned learning experiences", "File formats for saving slides"],
-        ans: 1,
-        note: "WHERETO guides hook, direction, exploration, and reflection."
+        q: "Which curriculum model is known as the 'Grassroots Model'?",
+        opts: ["Taba Model (1962)", "Tyler Model (1949)", "Waterfall Model"],
+        ans: 0,
+        note: "Hilda Taba's model starts from classroom realities and teachers' input."
       },
       {
-        q: "How can you reduce extraneous cognitive load when using digital tools?",
-        opts: ["Run multiple apps at once", "Give concise directions focused on one core concept", "Hide task instructions"],
-        ans: 1,
-        note: "Clear, minimal instructions keep attention on the target concept."
+        q: "Which framework uses backward design starting with Desired Results?",
+        opts: ["Understanding by Design (UbD)", "Random Activity Planning", "Textbook-Only Approach"],
+        ans: 0,
+        note: "UbD defines desired results and assessment evidence before planning learning activities."
       },
       {
-        q: "What defines an authentic assessment task?",
-        opts: ["Copying textbook definitions", "Applying knowledge to realistic situations", "Memorising isolated facts"],
+        q: "What is the defining feature of Outcome-Based Education (OBE)?",
+        opts: ["Ignoring assessment criteria", "Aligning teaching and assessment to clearly defined learner outcomes", "Teaching solely from slides"],
         ans: 1,
-        note: "Authentic tasks evaluate transfer in meaningful contexts."
+        note: "OBE focuses on what learners can demonstrably do by the end of a course."
+      },
+      {
+        q: "How does 'digital curriculum' differ from 'digital learning'?",
+        opts: ["Digital curriculum is the intentional design, organisation, and delivery of digital content", "They mean playing online games only", "Digital learning does not involve technology"],
+        ans: 0,
+        note: "Digital curriculum refers to intentional design and organisation, while digital learning refers to the learning experiences."
+      },
+      {
+        q: "Which three elements must stay aligned in a digital learning curriculum and environment?",
+        opts: ["Speed, colour, and font size", "Technology, pedagogy, and content", "Hardware price, screen size, and Wi-Fi logo"],
+        ans: 1,
+        note: "Effective digital curriculum keeps technology, pedagogy, and content aligned."
       }
     ];
 
@@ -1040,12 +1055,12 @@
       if (idx < quizData.length) {
         loadQ();
       } else {
-        metaEl.textContent = 'COMPLETED • UBD SUMMARY';
+        metaEl.textContent = 'COMPLETED • CURRICULUM DESIGN SUMMARY';
         qEl.textContent = `Final score: ${score} / ${quizData.length}`;
         oEl.innerHTML = '';
         fEl.textContent = score >= 7
-          ? 'Strong grasp of UbD alignment.'
-          : 'Review Stages 1–3 above to reinforce alignment.';
+          ? 'Strong grasp of all four curriculum design pillars.'
+          : 'Review the Four Reflections and Curriculum Models sections above to reinforce key ideas.';
         nBtn.textContent = 'Play Again ↻';
         nBtn.onclick = resetQuiz;
       }

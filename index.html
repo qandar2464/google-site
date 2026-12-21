@@ -396,6 +396,32 @@
     .media-card { background: var(--card); border: 1px dashed var(--accent); border-radius: 4px; padding: 26px; text-align: center; }
     .media-card h3 { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
     .media-card p { font-size: 13.8px; color: var(--muted); }
+    .video-embed {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 9 / 16;
+      margin: 14px auto 0;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #060808;
+    }
+    .video-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .video-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: #60a5fa;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .video-link:hover { text-decoration: underline; }
     .infographic-img {
       width: 100%;
       border-radius: 4px;
@@ -710,7 +736,18 @@
       <div class="media-grid">
         <div class="media-card">
           <h3>Video Key Takeaway</h3>
-          <p>Ringkasan 60–90 saat tentang perubahan cara anda merancang kelas. Masukkan melalui <strong>Insert → YouTube / Drive</strong>.</p>
+          <p>Ringkasan video pendek tentang perubahan cara merancang kelas (1 <em>key takeaway</em>).</p>
+          <div class="video-embed">
+            <iframe
+              src="https://www.youtube.com/embed/nzIeZMgqf3I"
+              title="Video Key Takeaway PQI6004"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <a href="https://youtube.com/shorts/nzIeZMgqf3I" target="_blank" rel="noopener noreferrer" class="video-link">
+            Buka di YouTube Shorts →
+          </a>
         </div>
         <div class="media-card">
           <h3>Infografik / Mind Map</h3>
@@ -957,4 +994,4 @@
     loadQ();
   </script>
 </body>
-</html> 
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Quiz | PQI6004 — Muhammad Hafiz Esqandar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="game">
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+  <nav id="navbar">
+    <a class="logo" href="index.html">MUHAMMAD HAFIZ ESQANDAR BIN ASMADI<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="nav-toggle-label">Menu</span>
+      <span id="navIcon">☰</span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="reflections.html">4 Reflections</a></li>
+      <li><a href="models.html">Models</a></li>
+      <li><a href="evolution.html">Evolution</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="game.html" class="active">Game</a></li>
+      <li><a href="media.html">Media</a></li>
+    </ul>
+  </nav>
+
+  <section class="bg-sec" id="game-zone">
+    <div class="container">
+      <span class="section-label">Interactive Zone</span>
+      <h1 class="section-title">PLAY GAME: CURRICULUM DESIGN QUIZ</h1>
+      <p class="section-sub">
+        Test your understanding across all four curriculum reflection pillars with 10 questions and
+        instant feedback.
+      </p>
+      <div class="game-card">
+        <div class="quiz-meta" id="quiz-meta">PRACTICE MODE • CURRICULUM DESIGN</div>
+        <div id="quiz-question" class="quiz-q">Loading question...</div>
+        <div id="quiz-options" class="quiz-opts"></div>
+        <div id="quiz-feedback" class="quiz-fb"></div>
+        <button id="quiz-next" class="btn" style="display:none; margin-top:16px;">Next Question →</button>
+      </div>
+      <div style="margin-top:28px;">
+        <a href="media.html" class="btn">NEXT: VIDEO &amp; INFOGRAPHIC →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>DIGITAL REFLECTION PORTFOLIO | <span>PQI6004</span> • UNIVERSITI MALAYA</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

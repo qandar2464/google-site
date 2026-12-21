@@ -209,6 +209,11 @@
         linear-gradient(180deg, rgba(9,12,12,0.91), rgba(9,12,12,0.85) 55%, rgba(9,12,12,0.95)),
         url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80');
     }
+    #memories {
+      background-image:
+        linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.86) 55%, rgba(9,12,12,0.96)),
+        url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1600&q=80');
+    }
     #application {
       background-image:
         linear-gradient(180deg, rgba(9,12,12,0.92), rgba(9,12,12,0.84) 55%, rgba(9,12,12,0.95)),
@@ -354,6 +359,38 @@
     .card p { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
     .card p:last-child { margin-bottom: 0; }
     .card-note { font-size: 12.8px; color: var(--silver); border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; }
+
+    /* MEMORY SNAPSHOTS */
+    .memory-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+    .memory-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .memory-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+      background: #0c1010;
+    }
+    .memory-caption {
+      padding: 16px 18px;
+    }
+    .memory-caption h3 {
+      font-family: 'Anton', Impact, sans-serif;
+      font-size: 18px;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    .memory-caption p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
 
     /* UBD INTERACTIVE TABS */
     .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
@@ -508,6 +545,7 @@
       <li><a href="#reflection">Reflection</a></li>
       <li><a href="#ubd">UbD</a></li>
       <li><a href="#growth">Evolution</a></li>
+      <li><a href="#memories">Memories</a></li>
       <li><a href="#resume">Resume</a></li>
       <li><a href="#game-zone">Game</a></li>
       <li><a href="#media">Media</a></li>
@@ -683,376 +721,39 @@
     </div>
   </section>
 
-  <section class="bg-sec" id="application">
+  <section class="bg-sec" id="memories">
     <div class="container">
-      <span class="section-label">05 — Future Application</span>
-      <h2 class="section-title">CARRYING THE LEARNING FORWARD</h2>
+      <span class="section-label">04B — Memory Snapshots</span>
+      <h2 class="section-title">DPP MEMORY SNAPSHOTS</h2>
       <p class="section-sub">
-        How these principles will translate into classroom instruction, training, and student development.
+        Replace these placeholders with your own DPP photos in the GitHub repository (for example,
+        <code>dpp-class.jpg</code>, <code>mayang-rumah-sahabat.jpg</code>, and <code>teaching-prep.jpg</code>).
+        Click any photo to enlarge.
       </p>
-      <div class="cards-3">
-        <div class="card">
-          <span class="card-num">01</span>
-          <h3>Instruction</h3>
-          <p>
-            Draft a compact alignment map before each unit—goals, evidence, and activities—to diagnose gaps
-            quickly when student work falls short.
-          </p>
-        </div>
-        <div class="card">
-          <span class="card-num">02</span>
-          <h3>Educational Technology</h3>
-          <p>
-            Pair lightweight simulations, labelled visuals, and short formative checks (such as exit tickets)
-            to catch misconceptions early.
-          </p>
-        </div>
-        <div class="card">
-          <span class="card-num">03</span>
-          <h3>Student Development</h3>
-          <p>
-            Design scenario-based tasks that encourage justification, digital ethics, and self-reflection for
-            unstructured problems.
-          </p>
-        </div>
-      </div>
-      <div class="quote">"An educator does not merely teach for today, but guides generations for tomorrow."</div>
-    </div>
-  </section>
-
-  <section class="bg-sec" id="resume">
-    <div class="container">
-      <span class="section-label">06 — Professional Profile</span>
-      <h2 class="section-title">RESUME SUMMARY</h2>
-      <p class="section-sub">
-        Academic and operational background supporting my systematic approach to teaching.
-      </p>
-      <div class="resume-grid">
-        <div class="resume-box">
-          <h3>Education</h3>
-          <p><strong>DPP</strong> — Universiti Malaya (Pedagogy, curriculum design &amp; reflection)</p>
-          <p><strong>Degree:</strong> Bachelor of Information Technology (Honours) in Cyber Security — UPTM Kuala Lumpur</p>
-          <p><strong>Diploma:</strong> Diploma in Computer Science (Programming fundamentals, data structures &amp; systems)</p>
-        </div>
-        <div class="resume-box">
-          <h3>Experience &amp; Skills</h3>
-          <ul>
-            <li>IT Support &amp; Ops Internship — PC Rent Sdn Bhd (diagnostics, documentation &amp; user support)</li>
-            <li>Digital learning materials, UI structure &amp; introductory 3D/visualisation</li>
-            <li>Systematic troubleshooting, networking basics &amp; team coordination</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bg-sec" id="game-zone">
-    <div class="container">
-      <span class="section-label">Interactive Zone</span>
-      <h2 class="section-title">PLAY GAME: UBD ALIGNMENT CHECK</h2>
-      <p class="section-sub">
-        Test your grasp of UbD design decisions across 10 questions. Each option includes a short rationale
-        so the quiz works as a learning aid rather than a simple score.
-      </p>
-      <div class="game-card">
-        <div class="quiz-meta" id="quiz-meta">PRACTICE MODE • UBD</div>
-        <div id="quiz-question" class="quiz-q">Loading question...</div>
-        <div id="quiz-options" class="quiz-opts"></div>
-        <div id="quiz-feedback" class="quiz-fb"></div>
-        <button id="quiz-next" class="btn" style="display:none; margin-top:16px;">Next Question →</button>
-      </div>
-    </div>
-  </section>
-
-  <section class="bg-sec" id="media">
-    <div class="container">
-      <span class="section-label">07 — Multimedia &amp; Interactivity</span>
-      <h2 class="section-title">VIDEO &amp; FEEDBACK</h2>
-      <p class="section-sub">
-        Supporting media alongside the portfolio to reinforce visual evidence, spoken narrative, and reader
-        review.
-      </p>
-      <div class="media-grid">
-        <div class="media-card">
-          <h3>Key Takeaway Video</h3>
-          <p>Short reflection video on planning lessons with one clear <em>key takeaway</em>.</p>
-          <div class="video-embed">
-            <video controls playsinline preload="metadata">
-              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/mp4">
-              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/quicktime">
-              Your browser does not support this video format.
-            </video>
-          </div>
-        </div>
-        <div class="media-card">
-          <h3>Infographic / Mind Map</h3>
-          <p>Concept map linking UbD, technology, and learner context. Click to enlarge.</p>
+      <div class="memory-grid">
+        <div class="memory-card">
           <img
-            src="Gemini_Generated_Image_f12ef30a048d193a%20(1).jpeg"
-            alt="PQI6004 Mind Map Infographic"
-            class="infographic-img"
+            src="IMG_5681.jpeg"
+            alt="DPP coursework and peer collaboration at Universiti Malaya"
+            class="memory-img"
             onclick="openLightbox(this.src)"
           />
+          <div class="memory-caption">
+            <h3>DPP Cohort &amp; Teamwork</h3>
+            <p>Group discussions, presentations, and peer coordination across PQI6001 and PQI6002.</p>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <img id="lightboxImg" src="" alt="Full view of Mind Map Infographic" />
-  </div>
-
-  <section class="bg-sec" id="conclusion">
-    <div class="container">
-      <span class="section-label">08 — Conclusion</span>
-      <h2 class="section-title">A MEANINGFUL JOURNEY.</h2>
-      <p>
-        This portfolio is a baseline rather than a finish line. By maintaining UbD alignment, choosing
-        technology deliberately, and adapting to learner readiness, I aim to build honest, resilient, and
-        meaningful learning experiences.
-      </p>
-      <a href="#home" class="btn">BACK TO TOP ↑</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>DIGITAL REFLECTION PORTFOLIO | <span>PQI6004</span> • UNIVERSITI MALAYA</p>
-  </footer>
-
-  <script>
-    // Collapsible Navbar
-    const navbar = document.getElementById('navbar');
-    const navToggle = document.getElementById('navToggle');
-    const navLinks = document.getElementById('navLinks');
-    const navIcon = document.getElementById('navIcon');
-
-    function setMenuOpen(open) {
-      navLinks.classList.toggle('open', open);
-      navToggle.setAttribute('aria-expanded', String(open));
-      navIcon.textContent = open ? '×' : '☰';
-    }
-
-    navToggle.addEventListener('click', () => {
-      setMenuOpen(!navLinks.classList.contains('open'));
-    });
-
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => setMenuOpen(false));
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!navbar.contains(e.target) && navLinks.classList.contains('open')) {
-        setMenuOpen(false);
-      }
-    });
-
-    // Reading progress bar
-    const progressBar = document.getElementById('progressBar');
-    window.addEventListener('scroll', () => {
-      const h = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = h > 0 ? (window.scrollY / h) * 100 : 0;
-      progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
-    }, { passive: true });
-
-    // Lightbox for infographic
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    function openLightbox(src) {
-      lightboxImg.src = src;
-      lightbox.classList.add('open');
-    }
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-    }
-
-    // UbD Tab switcher
-    const tabData = {
-      stage1: {
-        title: 'Stage 1 — Desired Results',
-        text: 'Defines enduring understandings, essential questions, and target competencies learners should carry forward.',
-        bullets: [
-          'Focuses on transferable principles rather than isolated trivia.',
-          'Prevents activity-first planning detached from outcomes.'
-        ]
-      },
-      stage2: {
-        title: 'Stage 2 — Assessment Evidence',
-        text: 'Determines credible evidence (performance tasks, quizzes, reflections) before planning daily activities so assessment measures understanding.',
-        bullets: [
-          'Combines open performance tasks with concise formative checks.',
-          'Success criteria align directly with Stage 1.'
-        ]
-      },
-      stage3: {
-        title: 'Stage 3 — Learning Plan',
-        text: 'Sequences activities, scaffolding, and technology integration to help learners reach the evidence in Stage 2.',
-        bullets: [
-          'WHERETO flow: direction, hook, inquiry, reflection, refinement.',
-          'Provides differentiated support based on learner readiness.'
-        ]
-      }
-    };
-    const panel = document.getElementById('tabPanel');
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const item = tabData[btn.dataset.tab];
-        panel.innerHTML =
-          '<h3>' + item.title + '</h3>' +
-          '<p>' + item.text + '</p>' +
-          '<ul>' + item.bullets.map(x => '<li>' + x + '</li>').join('') + '</ul>';
-      });
-    });
-
-    // Reflection filter chips
-    const topicCards = document.querySelectorAll('#reflection .card');
-    document.querySelectorAll('.chip').forEach(chip => {
-      chip.addEventListener('click', () => {
-        document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        const f = chip.dataset.filter;
-        topicCards.forEach(c => {
-          c.classList.toggle('dimmed', f !== 'all' && c.dataset.topic !== f);
-        });
-      });
-    });
-
-    // Reveal on scroll
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (e.isIntersecting) e.target.classList.add('visible');
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.card').forEach(c => obs.observe(c));
-
-    // Quiz Game (UbD) - 10 Questions
-    const quizData = [
-      {
-        q: "What is the FIRST step in backward design (UbD)?",
-        opts: ["Picking fun activities", "Identifying desired results and understandings", "Preparing slide decks"],
-        ans: 1,
-        note: "UbD starts with Stage 1 so activities stay anchored to learning goals."
-      },
-      {
-        q: "In UbD, what is the purpose of Stage 2 (Assessment Evidence)?",
-        opts: ["Defining evidence that learners truly understand", "Decorating the classroom", "Adding homework without a goal"],
-        ans: 0,
-        note: "Assessment evidence clarifies what understanding looks like before teaching begins."
-      },
-      {
-        q: "When are tools like GeoGebra or Educaplay most effective?",
-        opts: ["When they are most complex", "When aligned with objectives and learner readiness", "When used without clear instructions"],
-        ans: 1,
-        note: "Effective digital tools reduce conceptual friction rather than adding load."
-      },
-      {
-        q: "What is the main value of learner context in educator reflection?",
-        opts: ["Replacing assessment entirely", "Connecting concepts to real pacing and feedback", "Reducing class discussion"],
-        ans: 1,
-        note: "Context supports transfer and empathy toward diverse learners."
-      },
-      {
-        q: "What is the role of Essential Questions in Stage 1 of UbD?",
-        opts: ["Eliciting a single yes/no answer", "Stimulating inquiry and enduring reasoning", "Replacing textbooks completely"],
-        ans: 1,
-        note: "Strong essential questions invite ongoing investigation rather than rote recall."
-      },
-      {
-        q: "Why is Stage 3 (Learning Plan) designed AFTER Stages 1 and 2 in UbD?",
-        opts: ["So activities align with goals and evidence", "So teachers can skip assessment", "Because activities do not matter"],
-        ans: 0,
-        note: "Clear targets and evidence keep instructional activities focused."
-      },
-      {
-        q: "Which is an example of a quick formative understanding check?",
-        opts: ["End-of-semester exam", "A 2–3 question exit ticket", "A 20-page term paper"],
-        ans: 1,
-        note: "Short formative checks help spot misconceptions early."
-      },
-      {
-        q: "What does WHERETO support in Stage 3 of UbD?",
-        opts: ["Student attendance rosters", "Sequencing engaging, aligned learning experiences", "File formats for saving slides"],
-        ans: 1,
-        note: "WHERETO guides hook, direction, exploration, and reflection."
-      },
-      {
-        q: "How can you reduce extraneous cognitive load when using digital tools?",
-        opts: ["Run multiple apps at once", "Give concise directions focused on one core concept", "Hide task instructions"],
-        ans: 1,
-        note: "Clear, minimal instructions keep attention on the target concept."
-      },
-      {
-        q: "What defines an authentic assessment task?",
-        opts: ["Copying textbook definitions", "Applying knowledge to realistic situations", "Memorising isolated facts"],
-        ans: 1,
-        note: "Authentic tasks evaluate transfer in meaningful contexts."
-      }
-    ];
-
-    let idx = 0, score = 0;
-    const metaEl = document.getElementById('quiz-meta');
-    const qEl = document.getElementById('quiz-question');
-    const oEl = document.getElementById('quiz-options');
-    const fEl = document.getElementById('quiz-feedback');
-    const nBtn = document.getElementById('quiz-next');
-
-    function loadQ() {
-      const item = quizData[idx];
-      metaEl.textContent = `QUESTION ${idx + 1} OF ${quizData.length} • SCORE: ${score}`;
-      qEl.textContent = item.q;
-      oEl.innerHTML = '';
-      fEl.textContent = '';
-      nBtn.style.display = 'none';
-
-      item.opts.forEach((opt, i) => {
-        const b = document.createElement('button');
-        b.className = 'quiz-opt';
-        b.textContent = opt;
-        b.onclick = () => {
-          document.querySelectorAll('.quiz-opt').forEach(x => x.disabled = true);
-          if (i === item.ans) {
-            b.classList.add('correct');
-            score++;
-            fEl.textContent = '✅ Correct — ' + item.note;
-          } else {
-            b.classList.add('wrong');
-            oEl.children[item.ans].classList.add('correct');
-            fEl.textContent = '❌ Not quite — ' + item.note;
-          }
-          metaEl.textContent = `QUESTION ${idx + 1} OF ${quizData.length} • SCORE: ${score}`;
-          nBtn.style.display = 'inline-block';
-        };
-        oEl.appendChild(b);
-      });
-    }
-
-    function resetQuiz() {
-      idx = 0;
-      score = 0;
-      nBtn.textContent = 'Next Question →';
-      nBtn.onclick = handleNext;
-      loadQ();
-    }
-
-    function handleNext() {
-      idx++;
-      if (idx < quizData.length) {
-        loadQ();
-      } else {
-        metaEl.textContent = 'COMPLETED • UBD SUMMARY';
-        qEl.textContent = `Final score: ${score} / ${quizData.length}`;
-        oEl.innerHTML = '';
-        fEl.textContent = score >= 7
-          ? 'Strong grasp of UbD alignment.'
-          : 'Review Stages 1–3 above to reinforce alignment.';
-        nBtn.textContent = 'Play Again ↻';
-        nBtn.onclick = resetQuiz;
-      }
-    }
-
-    nBtn.onclick = handleNext;
-    loadQ();
-  </script>
-</body>
-</html>
+        <div class="memory-card">
+          <img
+            src="Code_Generated_Image.jpeg"
+            alt="MAYANG outreach activity at Rumah Sahabat Hulu Langat"
+            class="memory-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="memory-caption">
+            <h3>MAYANG Outreach</h3>
+            <p>Community engagement and appreciation work with Rumah Sahabat in Hulu Langat.</p>
+          </div>
+        </div>
+        <div class="memory-card">
+          <img

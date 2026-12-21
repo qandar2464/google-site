@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media | PQI6004 — Muhammad Hafiz Esqandar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="media">
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+  <nav id="navbar">
+    <a class="logo" href="index.html">MUHAMMAD HAFIZ ESQANDAR BIN ASMADI<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="nav-toggle-label">Menu</span>
+      <span id="navIcon">☰</span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="reflections.html">4 Reflections</a></li>
+      <li><a href="models.html">Models</a></li>
+      <li><a href="evolution.html">Evolution</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="game.html">Game</a></li>
+      <li><a href="media.html" class="active">Media</a></li>
+    </ul>
+  </nav>
+
+  <section class="bg-sec" id="media">
+    <div class="container">
+      <span class="section-label">07 — Multimedia &amp; Interactivity</span>
+      <h1 class="section-title">VIDEO &amp; INFOGRAPHIC</h1>
+      <p class="section-sub">Supporting media reinforcing my curriculum design reflection and concept mapping.</p>
+      <div class="media-grid">
+        <div class="media-card">
+          <h3>Key Takeaway Video</h3>
+          <p>Short reflection video capturing my main takeaway from PQI6004.</p>
+          <div class="video-embed">
+            <video controls playsinline preload="metadata">
+              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/mp4">
+              <source src="419b2111ad3247e8b6a10fa7c0b4de1e.mov" type="video/quicktime">
+              Your browser does not support this video format.
+            </video>
+          </div>
+        </div>
+        <div class="media-card">
+          <h3>Infographic / Mind Map</h3>
+          <p>Visual concept map summarising curriculum design. Click to enlarge.</p>
+          <img
+            src="Gemini_Generated_Image_f12ef30a048d193a%20(1).jpeg"
+            alt="PQI6004 Curriculum Design Mind Map Infographic"
+            class="infographic-img"
+            onclick="openLightbox(this.src)"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Full view of Mind Map Infographic" />
+  </div>
+
+  <section class="bg-sec" id="conclusion">
+    <div class="container">
+      <span class="section-label">08 — Conclusion</span>
+      <h2 class="section-title">A MEANINGFUL JOURNEY.</h2>
+      <p>
+        Curriculum design is never static. By understanding Malaysia's curriculum evolution, balancing
+        all four design orientations, applying sound curriculum models, and aligning digital learning
+        environments, I aim to create impactful learning experiences for future generations.
+      </p>
+      <a href="index.html" class="btn">BACK TO HOME ↑</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>DIGITAL REFLECTION PORTFOLIO | <span>PQI6004</span> • UNIVERSITI MALAYA</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

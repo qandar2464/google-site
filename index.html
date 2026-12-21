@@ -221,22 +221,8 @@
       max-width: 680px;
       color: var(--silver);
       font-size: 15.2px;
-      margin-bottom: 16px;
-    }
-    .goals-box {
-      max-width: 680px;
-      background: rgba(12, 16, 16, 0.85);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 4px;
-      padding: 14px 18px;
       margin-bottom: 24px;
-      font-size: 13.8px;
-      color: var(--muted);
     }
-    .goals-box strong { color: var(--white); }
-    .goals-box ul { margin: 8px 0 0 18px; color: var(--silver); }
-    .goals-box li { margin-bottom: 4px; }
 
     .btn {
       display: inline-block;
@@ -255,13 +241,6 @@
       transition: transform 0.2s, background 0.2s, color 0.2s;
     }
     .btn:hover { background: var(--white); color: #090c0c; transform: translateY(-2px); }
-    .btn-ghost {
-      background: transparent;
-      border: 1px solid var(--border);
-      box-shadow: none;
-      margin-top: 12px;
-    }
-    .btn-ghost:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 
     /* FILTER PILLS */
     .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
@@ -417,26 +396,6 @@
     .media-card { background: var(--card); border: 1px dashed var(--accent); border-radius: 4px; padding: 26px; text-align: center; }
     .media-card h3 { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; color: var(--white); margin-bottom: 10px; }
     .media-card p { font-size: 13.8px; color: var(--muted); }
-    .script-box {
-      margin-top: 20px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 4px;
-      padding: 22px;
-    }
-    .script-box h3 {
-      font-family: 'Anton', Impact, sans-serif;
-      text-transform: uppercase;
-      color: var(--white);
-      margin-bottom: 8px;
-      font-size: 20px;
-    }
-    .script-text {
-      color: var(--silver);
-      font-size: 14px;
-      white-space: pre-line;
-    }
     .infographic-img {
       width: 100%;
       border-radius: 4px;
@@ -463,21 +422,6 @@
       max-height: 90vh;
       border-radius: 4px;
       border: 1px solid var(--border);
-    }
-    .lightbox-close {
-      position: fixed;
-      top: 18px;
-      right: 22px;
-      background: var(--card);
-      color: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 3px;
-      padding: 8px 14px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      cursor: pointer;
     }
 
     #conclusion p { max-width: 740px; margin: 0 auto 18px; color: var(--muted); font-size: 14.8px; }
@@ -516,17 +460,9 @@
         Portfolio refleksi digital oleh <strong>Muhammad Hafiz Esqandar bin Asmadi</strong> bagi kursus
         <strong>PQI6004</strong> (Tugasan 1 — 20% wajaran). Dokumen ini menghubungkan pengalaman sebenar
         dalam bidang keselamatan siber dan sokongan operasi IT dengan perancangan pengajaran berstruktur
-        berasaskan <em>Understanding by Design (UbD)</em>, integrasi teknologi pendidikan, serta kebolehan
-        dan rentak pembelajaran pelajar.
+        berasaskan <em>Understanding by Design (UbD)</em>, integrasi teknologi pendidikan, serta pembelajaran
+        kontekstual dan komuniti.
       </p>
-      <div class="goals-box">
-        <strong>Matlamat Pembelajaran Kursus (PQI6004):</strong>
-        <ul>
-          <li>Merangka unit pengajaran menggunakan *backward design* UbD yang selari dengan bukti pentaksiran.</li>
-          <li>Memilih teknologi pendidikan (seperti Educaplay dan GeoGebra) secara berhemah untuk mengurangkan beban kognitif.</li>
-          <li>Menyesuaikan bimbingan dan tempo bagi pelajar yang berbeza kebolehan serta menulis refleksi berasaskan bukti.</li>
-        </ul>
-      </div>
       <a href="#reflection" class="btn">TEROKA REFLEKSI →</a>
     </div>
   </header>
@@ -578,7 +514,7 @@
         <button class="chip active" data-filter="all">Semua</button>
         <button class="chip" data-filter="ubd">UbD</button>
         <button class="chip" data-filter="tech">Teknologi</button>
-        <button class="chip" data-filter="community">Rentak Pelajar</button>
+        <button class="chip" data-filter="community">Komuniti</button>
       </div>
       <div class="cards-3">
         <div class="card" data-topic="ubd">
@@ -598,9 +534,9 @@
           <span class="card-num">REFLEKSI 02</span>
           <h3>Integrasi Teknologi</h3>
           <p>
-            Pengalaman menggunakan <em>Educaplay Froggy Jumps</em> untuk topik <em>Integers</em> Tingkatan 1 serta
-            penerokaan <em>GeoGebra</em> menunjukkan bahawa nilai pedagogi bergantung pada ketepatan penjajaran,
-            bukan kerumitan antara muka.
+            Pengalaman dengan platform seperti Educaplay dan GeoGebra menunjukkan bahawa nilai pedagogi bergantung
+            pada ketepatan penjajaran, bukan kerumitan antara muka. Alat yang terlalu berat boleh menambah beban
+            kognitif dan mengaburkan konsep utama.
           </p>
           <p>
             Teknologi paling berjaya apabila ia memberi maklum balas segera, memvisualisasikan perubahan, dan
@@ -610,16 +546,16 @@
         </div>
         <div class="card" data-topic="community">
           <span class="card-num">REFLEKSI 03</span>
-          <h3>Kebolehan &amp; Rentak Pelajar</h3>
+          <h3>Konteks &amp; Komuniti</h3>
           <p>
-            Dalam satu bilik darjah, ada pelajar yang cepat tangkap dan ada yang perlukan masa lebih untuk membina
-            kefahaman. Perbezaan latar belakang, keyakinan, dan tahap kesediaan menuntut fleksibiliti yang tinggi.
+            Kerja berpasukan dan keterlibatan komuniti mendedahkan jurang antara andaian perancang dengan realiti
+            peserta. Perbezaan latar belakang, akses peranti, dan bahasa menuntut fleksibiliti yang tinggi.
           </p>
           <p>
-            Refleksi jujur selepas setiap sesi membantu saya menyesuaikan tempo, memperjelas contoh,
-            dan menyediakan ruang bimbingan yang lebih inklusif.
+            Refleksi jujur selepas setiap sesi membantu saya menyesuaikan tempo, memperjelas contoh tempatan,
+            dan membina ruang belajar yang lebih inklusif.
           </p>
-          <div class="card-note">Implication: Sediakan perancah bertingkat mengikut tahap pelajar.</div>
+          <div class="card-note">Implication: Kaitkan masalah tugasan dengan situasi sebenar komuniti.</div>
         </div>
       </div>
     </div>
@@ -676,8 +612,8 @@
         <div class="growth-item">
           <h3>Keyakinan Diri</h3>
           <p>
-            Sepanjang belajar di kelas ini, saya belajar merangka satu UbD yang bagus dan sesuai serta mengaitkan
-            penggunaan teknologi untuk pembelajaran yang menarik sambil kekal tenang mengurus dinamika kelas.
+            Lebih bersedia menerima kritikan membina, merombak perancangan apabila maklum balas menunjukkan
+            kekeliruan pelajar, dan mengekalkan ketenangan ketika mengurus dinamika kumpulan.
           </p>
         </div>
       </div>
@@ -758,7 +694,7 @@
         <div class="quiz-meta" id="quiz-meta">MOD LATIHAN • UBD</div>
         <div id="quiz-question" class="quiz-q">Memuatkan soalan...</div>
         <div id="quiz-options" class="quiz-opts"></div>
-        <div id="quiz-feedback" class="quiz-fb" aria-live="polite"></div>
+        <div id="quiz-feedback" class="quiz-fb"></div>
         <button id="quiz-next" class="btn" style="display:none; margin-top:16px;">Soalan Seterusnya →</button>
       </div>
     </div>
@@ -774,7 +710,7 @@
       <div class="media-grid">
         <div class="media-card">
           <h3>Video Key Takeaway</h3>
-          <p>Ringkasan video pendek (~2 minit) dengan satu <em>key takeaway</em> utama. Masukkan melalui <strong>Insert → YouTube / Drive</strong>.</p>
+          <p>Ringkasan 60–90 saat tentang perubahan cara anda merancang kelas. Masukkan melalui <strong>Insert → YouTube / Drive</strong>.</p>
         </div>
         <div class="media-card">
           <h3>Infografik / Mind Map</h3>
@@ -787,26 +723,11 @@
           />
         </div>
       </div>
-
-      <div class="script-box">
-        <h3>Skrip Video (1 Key Takeaway)</h3>
-        <p class="script-text" id="videoScript">Assalamualaikum dan hai semua. Saya Muhammad Hafiz Esqandar, pelajar DPP di Universiti Malaya untuk kursus PQI6004. Hari ini saya nak kongsikan video key takeaway bagi tugasan Assignment 1—iaitu portfolio refleksi digital tentang perkembangan diri, konsep kursus, dan aplikasi dunia sebenar.
-
-Matlamat saya masuk kursus ini mudah saja: nak belajar merancang pengajaran dengan lebih tersusun, memilih teknologi yang betul-betul membantu, dan menulis refleksi yang jujur berdasarkan pengalaman sebenar.
-
-Dalam portfolio ini, saya pegang satu key takeaway utama: merancang kelas dengan rangka UbD yang jelas, lalu memanfaatkan teknologi seperti Educaplay Froggy Jumps dan GeoGebra dengan bimbingan yang sesuai untuk kepelbagaian pelajar. Melalui penggunaan Educaplay Froggy Jumps untuk topik Integers Tingkatan 1, saya nampak alat digital paling berkesan bila tidak serabut, dan bila ada pelajar yang cepat tangkap atau perlukan masa lebih, kita sedia ruang bimbingan yang kena dengan tahap mereka.
-
-Sepanjang saya belajar di kelas ni, saya belajar macam mana nak rangka satu UbD yang bagus dan sesuai, dan kaitkan penggunaan teknologi untuk pembelajaran yang menarik. Lepas ni, saya nak guna peta perancangan ringkas sebelum kelas, buat semakan faham pendek, dan bagi tugasan ikut situasi sebenar.
-
-Jemput teroka bahagian refleksi, infografik, resume, dan elemen interaktif dalam portfolio ini. Terima kasih kerana menonton.</p>
-        <button type="button" class="btn btn-ghost" id="copyScriptBtn">Salin Skrip</button>
-      </div>
     </div>
   </section>
 
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="Paparan penuh Infografik Mind Map">
-    <button type="button" class="lightbox-close" onclick="event.stopPropagation(); closeLightbox();">Tutup ×</button>
-    <img id="lightboxImg" src="" alt="Paparan penuh Infografik Mind Map" onclick="event.stopPropagation()" />
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Paparan penuh Infografik Mind Map" />
   </div>
 
   <section class="bg-sec" id="conclusion">
@@ -815,8 +736,8 @@ Jemput teroka bahagian refleksi, infografik, resume, dan elemen interaktif dalam
       <h2 class="section-title">PERJALANAN YANG BERMAKNA.</h2>
       <p>
         Portfolio ini bukan titik penamat, tetapi garis dasar untuk iterasi seterusnya. Dengan mengekalkan
-        penjajaran UbD, memilih teknologi secara berhemah, dan menyesuaikan bimbingan mengikut rentak pelajar,
-        saya berharap dapat membina pengalaman pembelajaran yang lebih jujur, berdaya tahan, dan bermakna.
+        penjajaran UbD, memilih teknologi secara berhemah, dan mendengar konteks komuniti, saya berharap dapat
+        membina pengalaman pembelajaran yang lebih jujur, berdaya tahan, dan bermakna.
       </p>
       <a href="#home" class="btn">KEMBALI KE ATAS ↑</a>
     </div>
@@ -845,22 +766,6 @@ Jemput teroka bahagian refleksi, infografik, resume, dan elemen interaktif dalam
     function closeLightbox() {
       lightbox.classList.remove('open');
     }
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
-    });
-
-    // Copy script button
-    const copyScriptBtn = document.getElementById('copyScriptBtn');
-    const videoScript = document.getElementById('videoScript');
-    copyScriptBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(videoScript.textContent.trim());
-        copyScriptBtn.textContent = 'Disalin ✓';
-        setTimeout(() => { copyScriptBtn.textContent = 'Salin Skrip'; }, 1800);
-      } catch {
-        copyScriptBtn.textContent = 'Gagal menyalin';
-      }
-    });
 
     // UbD Tab switcher
     const tabData = {
@@ -1052,4 +957,4 @@ Jemput teroka bahagian refleksi, infografik, resume, dan elemen interaktif dalam
     loadQ();
   </script>
 </body>
-</html>
+</html> 

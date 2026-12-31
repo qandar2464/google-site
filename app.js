@@ -59,24 +59,36 @@ if (chips.length) {
 // Models tabs
 const tabData = {
   tyler: {
-    title: 'Tyler Model (Ralph Tyler, 1949) — Objectives / Rationale',
-    text: 'A top-down, logical framework anchored around four fundamental questions: defining educational purposes, selecting learning experiences, organising those experiences, and evaluating whether the purposes were attained.',
-    bullets: ['Clarifies aims before selecting classroom content or activities.', 'Ensures evaluation directly measures stated learning objectives.']
+    title: 'The Objectives / Rationale Tyler Model (Ralph Tyler, 1949)',
+    text: 'The Objectives / Rationale Tyler Model (Ralph Tyler, 1949) is designed to ask students to formulate learning goals and to determine their rationale. A bottom-up, logical approach based on four basic questions: What is the purpose of learning to do something? What learning experiences can be used to achieve these purposes? How can these learning experiences be organised? And, is it successful in achieving the purposes?',
+    bullets: [
+      'Defines goals prior to choosing classroom activities or materials.',
+      'Facilitates the assessment to be directly aligned to learning outcomes.'
+    ]
   },
   taba: {
-    title: 'Taba Model (Hilda Taba, 1962) — Grassroots Model',
-    text: 'An inductive, teacher-driven approach that begins in the classroom—diagnosing learner needs first and building up from specific teaching-learning units to a broader curriculum.',
-    bullets: ['Empowers teachers as active curriculum developers.', 'Prioritises learners’ actual needs and classroom realities.']
+    title: 'Taba Model (Hilda Taba, 1962) – Grassroots Model',
+    text: 'An approach that starts in classroom; it is teacher-driven and follows an inductive process; is learning needs-based, i.e. diagnosis of learner needs first; gradually leads to a wider curriculum by starting with teaching learning units.',
+    bullets: [
+      'Involves teachers as active curriculum developers.',
+      'Focuses on what students need and at school.'
+    ]
   },
   ubd: {
     title: 'Understanding by Design (UbD) — Backward Design',
-    text: 'Starts from the end goal in three stages: identifying desired results, determining acceptable assessment evidence, and finally planning aligned learning experiences.',
-    bullets: ['Focuses on enduring understandings and transfer of knowledge.', 'Prevents activity-first planning detached from outcomes.']
+    text: 'Develops from the end goal in three steps: Desired outcomes, assessment evidence that is acceptable, and then learning experiences planned to meet the assessment evidence.',
+    bullets: [
+      'Emphasizes long-term knowledge and understanding.',
+      'Avoids planning for activity without considering outcomes.'
+    ]
   },
   obe: {
     title: 'Outcome-Based Education (OBE)',
-    text: 'Focuses strictly on clearly defined learning outcomes that learners must be able to demonstrate by the end of a course or programme, aligning teaching and assessment backward from those outcomes.',
-    bullets: ['Emphasises measurable competencies and student demonstration.', 'Encourages continuous quality improvement through alignment.']
+    text: 'Teaches and assesses backward from clearly-stated learning outcomes that must be met by students in the end of a course or programme.',
+    bullets: [
+      'Focuses on skills that can be measured and student performance.',
+      'Promotes ongoing improvements through alignment.'
+    ]
   }
 };
 const panel = document.getElementById('tabPanel');
@@ -95,16 +107,16 @@ if (panel) {
 const metaEl = document.getElementById('quiz-meta');
 if (metaEl) {
   const quizData = [
-    { q: "How is the KLSR (1960s–1982) in Malaysia best described?", opts: ["Fully digital and student-led", "Content- and exam-oriented, focused on basic literacy", "Project-based with no exams"], ans: 1, note: "KLSR was teacher-centred, exam-oriented, and focused on content mastery and basic education." },
-    { q: "What shift is represented in Malaysia's evolution from KLSR to KSSM?", opts: ["Moving toward holistic, standards-based, 21st-century readiness", "Removing all subjects except reading", "Focusing only on memorisation"], ans: 0, note: "Malaysia's curriculum evolved from basic literacy toward holistic, 21st-century learning." },
-    { q: "Which curriculum orientation focuses on sequence and progression from simple to complex?", opts: ["Value-oriented", "Structure-oriented", "Exam-oriented"], ans: 1, note: "Structure-oriented design emphasises organisation, sequence, and alignment of learning." },
-    { q: "What is the main focus of a value-oriented curriculum design?", opts: ["Moral, ethical, cultural, and national values", "Only hardware specifications", "Speed of note-taking"], ans: 0, note: "Value-oriented design develops character, attitudes, worldview, and holistic growth." },
-    { q: "What is the core difference between curriculum theory and a curriculum model?", opts: ["They are identical with no difference", "Theory provides guiding principles; a model organises them into a framework", "A model replaces teaching completely"], ans: 1, note: "Theory asks what/why/how to teach, while a model guides logical design decisions." },
-    { q: "Which curriculum model is known as the 'Grassroots Model'?", opts: ["Taba Model (1962)", "Tyler Model (1949)", "Waterfall Model"], ans: 0, note: "Hilda Taba's model starts from classroom realities and teachers' input." },
-    { q: "Which framework uses backward design starting with Desired Results?", opts: ["Understanding by Design (UbD)", "Random Activity Planning", "Textbook-Only Approach"], ans: 0, note: "UbD defines desired results and assessment evidence before planning learning activities." },
-    { q: "What is the defining feature of Outcome-Based Education (OBE)?", opts: ["Ignoring assessment criteria", "Aligning teaching and assessment to clearly defined learner outcomes", "Teaching solely from slides"], ans: 1, note: "OBE focuses on what learners can demonstrably do by the end of a course." },
-    { q: "How does 'digital curriculum' differ from 'digital learning'?", opts: ["Digital curriculum is the intentional design, organisation, and delivery of digital content", "They mean playing online games only", "Digital learning does not involve technology"], ans: 0, note: "Digital curriculum refers to intentional design and organisation, while digital learning refers to the learning experiences." },
-    { q: "Which three elements must stay aligned in a digital learning curriculum and environment?", opts: ["Speed, colour, and font size", "Technology, pedagogy, and content", "Hardware price, screen size, and Wi-Fi logo"], ans: 1, note: "Effective digital curriculum keeps technology, pedagogy, and content aligned." }
+    { q: "How is the transition from KLSR (1960s–1982) to KSSM described?", opts: ["A gradual movement to a holistic, 21st century readiness", "Removing all subjects except reading", "Focusing only on memorisation"], ans: 0, note: "The transition from KLSR (1960s–1982) to the current KSSM is a gradual movement to a holistic, 21st century readiness." },
+    { q: "What is the takeaway for today's curriculum approach?", opts: ["Balance between content mastery and critical thinking and character-building", "Exam scores only", "No lesson planning"], ans: 0, note: "Takeaway: Today's curriculum approach is to find a balance between content mastery and critical thinking and character-building." },
+    { q: "Which four orientations are used in curriculum design?", opts: ["Structure, content, value, and process", "Slides, fonts, audio, and video", "Tests, grades, marks, and ranks"], ans: 0, note: "Good designers use all four orientations: the orientation of structure, content, value, and process." },
+    { q: "What is the key insight on the four orientations?", opts: ["All four orientations are necessary but not enough – use them all at the right time and in the right amount", "Pick only one and ignore the rest", "Only use process"], ans: 0, note: "All four orientations are necessary but not enough – use them all at the right time and in the right amount." },
+    { q: "In the context of curriculum, what does curriculum theory explain?", opts: ["What, why, and how to teach", "Only classroom seating", "School bus routes"], ans: 0, note: "Curriculum theory explains what, why, and how to teach." },
+    { q: "Which model is the Grassroots Model?", opts: ["Taba Model (Hilda Taba, 1962)", "Tyler Model (1949)", "None"], ans: 0, note: "Taba Model (Hilda Taba, 1962) – Grassroots Model starts in the classroom." },
+    { q: "How does Understanding by Design (UbD) develop?", opts: ["From the end goal in three steps: desired outcomes, assessment evidence, and learning experiences", "Randomly picking slides", "Ignoring outcomes"], ans: 0, note: "UbD develops from the end goal in three steps." },
+    { q: "What does Outcome-Based Education (OBE) focus on?", opts: ["Skills that can be measured and student performance", "Textbook page counts", "Attendance only"], ans: 0, note: "OBE focuses on skills that can be measured and student performance." },
+    { q: "What is digital curriculum?", opts: ["Intentional design, organization and delivery of learning content in digital formats", "Printing PDFs only", "Turning off Wi-Fi"], ans: 0, note: "Digital curriculum refers to the intentional design, organization and delivery of learning content in digital formats." },
+    { q: "What needs to be aligned for meaningful digital learning?", opts: ["Technology, pedagogy, and content", "Screen brightness only", "Laptop stickers"], ans: 0, note: "Technology, pedagogy, and content need to be aligned to be of value to meaningful digital learning." }
   ];
 
   let idx = 0, score = 0;
